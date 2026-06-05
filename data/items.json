@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Backpacks",
+    "slug": "backpacks",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Employee Onboarding Kits",
+      "Mission Trip Merchandise"
+    ]
+  },
+  {
+    "name": "Banners",
+    "slug": "banners",
+    "solutions": [
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Awareness Campaigns"
+    ]
+  },
+  {
+    "name": "Blankets",
+    "slug": "blankets",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Client Appreciation Merchandise",
+      "Ministry Appreciation Gifts",
+      "Speaker Merchandise"
+    ]
+  },
+  {
+    "name": "Button Down Shirts",
+    "slug": "button-down-shirts",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Apparel",
+      "Volunteer Apparel"
+    ]
+  },
+  {
+    "name": "Buttons",
+    "slug": "buttons",
+    "solutions": [
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Awareness Campaigns"
+    ]
+  },
+  {
+    "name": "Caps",
+    "slug": "caps",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Company Apparel",
+      "Fundraising Merchandise",
+      "Mission Trip Merchandise",
+      "Student Organization Apparel",
+      "Volunteer Apparel",
+      "Volunteer Appreciation",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Coloring Books",
+    "slug": "coloring-books",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Vacation Bible School Kits"
+    ]
+  },
+  {
+    "name": "Desk Calendars",
+    "slug": "desk-calendars",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Client Appreciation Merchandise",
+      "Corporate Gifting Solutions",
+      "Donor Appreciation Merchandise",
+      "Employee Onboarding Kits",
+      "Employee Recognition Merchandise",
+      "Graduation Merchandise",
+      "Ministry Appreciation Gifts"
+    ]
+  },
+  {
+    "name": "Drawstring Bags",
+    "slug": "drawstring-bags",
+    "solutions": [
+      "Churches & Ministries",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Community Outreach Products",
+      "Event Merchandise",
+      "Mission Trip Merchandise",
+      "Student Orientation Kits",
+      "Vacation Bible School Kits",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Embroidered Apparel",
+    "slug": "embroidered-apparel",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Apparel",
+      "Employee Onboarding Kits"
+    ]
+  },
+  {
+    "name": "Gel Highlighters",
+    "slug": "gel-highlighters",
+    "solutions": [
+      "Churches & Ministries",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Conference Merchandise",
+      "Evangelism Giveaways",
+      "Student Orientation Kits"
+    ]
+  },
+  {
+    "name": "Gel highlighters",
+    "slug": "gel-highlighters",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Event Merchandise"
+    ]
+  },
+  {
+    "name": "Hoodies",
+    "slug": "hoodies",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Company Apparel",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Event Merchandise",
+      "Fundraising Merchandise",
+      "Graduation Merchandise",
+      "Mission Trip Merchandise",
+      "Student Organization Apparel",
+      "Student Orientation Kits",
+      "VIP Attendee Packages",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Jackets",
+    "slug": "jackets",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Company Apparel",
+      "Employee Recognition Merchandise",
+      "Volunteer Apparel",
+      "Volunteer Appreciation"
+    ]
+  },
+  {
+    "name": "Journals",
+    "slug": "journals",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Donor Appreciation Merchandise",
+      "Event Merchandise",
+      "Graduation Merchandise",
+      "Networking Event Merchandise",
+      "Registration Kits",
+      "Speaker Merchandise",
+      "VIP Attendee Packages",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Key Chains",
+    "slug": "key-chains",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Corporate Gifting Solutions",
+      "Evangelism Giveaways",
+      "Networking Event Merchandise",
+      "Student Organization Apparel",
+      "Trade Show Merchandise"
+    ]
+  },
+  {
+    "name": "Kids Sunglasses",
+    "slug": "kids-sunglasses",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Vacation Bible School Kits"
+    ]
+  },
+  {
+    "name": "Lanyards",
+    "slug": "lanyards",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Campus Event Merchandise",
+      "Company Event Merchandise",
+      "Evangelism Giveaways",
+      "Event Merchandise",
+      "Networking Event Merchandise",
+      "Registration Kits",
+      "Sponsor Merchandise",
+      "Student Orientation Kits",
+      "Trade Show Merchandise",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Magnets",
+    "slug": "magnets",
+    "solutions": [
+      "Churches & Ministries",
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Evangelism Giveaways"
+    ]
+  },
+  {
+    "name": "Mouse Pads",
+    "slug": "mouse-pads",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Employee Onboarding Kits"
+    ]
+  },
+  {
+    "name": "Notebooks",
+    "slug": "notebooks",
+    "solutions": [
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Client Appreciation Merchandise",
+      "Community Outreach Products",
+      "Employee Onboarding Kits",
+      "Speaker Merchandise",
+      "Sponsor Merchandise",
+      "Student Orientation Kits"
+    ]
+  },
+  {
+    "name": "Office Supplies",
+    "slug": "office-supplies",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Corporate Gifting Solutions"
+    ]
+  },
+  {
+    "name": "Pens",
+    "slug": "pens",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Client Appreciation Merchandise",
+      "Community Outreach Products",
+      "Employee Onboarding Kits",
+      "Evangelism Giveaways",
+      "Registration Kits",
+      "Speaker Merchandise",
+      "Sponsor Merchandise",
+      "Trade Show Merchandise"
+    ]
+  },
+  {
+    "name": "Phone Holders",
+    "slug": "phone-holders",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Campus Event Merchandise",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Corporate Gifting Solutions",
+      "Employee Onboarding Kits",
+      "Event Merchandise",
+      "Registration Kits",
+      "Sponsor Merchandise",
+      "Student Orientation Kits",
+      "Trade Show Merchandise",
+      "VIP Attendee Packages",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Pocket Notebooks",
+    "slug": "pocket-notebooks",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Evangelism Giveaways"
+    ]
+  },
+  {
+    "name": "Polos",
+    "slug": "polos",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Apparel",
+      "Volunteer Apparel"
+    ]
+  },
+  {
+    "name": "Premium Apparel",
+    "slug": "premium-apparel",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Employee Recognition Merchandise"
+    ]
+  },
+  {
+    "name": "Premium Journals",
+    "slug": "premium-journals",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Ministry Appreciation Gifts"
+    ]
+  },
+  {
+    "name": "Premium Notebooks",
+    "slug": "premium-notebooks",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Corporate Gifting Solutions",
+      "Ministry Appreciation Gifts"
+    ]
+  },
+  {
+    "name": "Premium Sunglasses",
+    "slug": "premium-sunglasses",
+    "solutions": [
+      "Conferences & Events"
+    ],
+    "subsections": [
+      "VIP Attendee Packages"
+    ]
+  },
+  {
+    "name": "Quarter Zip Sweaters",
+    "slug": "quarter-zip-sweaters",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Company Apparel",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Graduation Merchandise",
+      "Student Orientation Kits",
+      "VIP Attendee Packages"
+    ]
+  },
+  {
+    "name": "Rally Towels",
+    "slug": "rally-towels",
+    "solutions": [
+      "Churches & Ministries",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Campus Event Merchandise",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Retractable Banners",
+    "slug": "retractable-banners",
+    "solutions": [
+      "Conferences & Events",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Event Merchandise",
+      "Event Signage",
+      "Trade Show Merchandise"
+    ]
+  },
+  {
+    "name": "Scripture Cards",
+    "slug": "scripture-cards",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Evangelism Giveaways"
+    ]
+  },
+  {
+    "name": "Shirts",
+    "slug": "shirts",
+    "solutions": [
+      "Churches & Ministries",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Campus Event Merchandise",
+      "Event Merchandise",
+      "Mission Trip Merchandise",
+      "Student Organization Apparel",
+      "Volunteer Apparel",
+      "Volunteer Appreciation"
+    ]
+  },
+  {
+    "name": "Sleeve Patches",
+    "slug": "sleeve-patches",
+    "solutions": [
+      "Churches & Ministries"
+    ],
+    "subsections": [
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Sponsor Merchandise",
+    "slug": "sponsor-merchandise",
+    "solutions": [
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Event Merchandise"
+    ]
+  },
+  {
+    "name": "Sport Jerseys",
+    "slug": "sport-jerseys",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Company Apparel",
+      "Fundraising Merchandise",
+      "Student Organization Apparel",
+      "Volunteer Apparel",
+      "Volunteer Appreciation",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Stickers",
+    "slug": "stickers",
+    "solutions": [
+      "Churches & Ministries",
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Community Outreach Products",
+      "Evangelism Giveaways"
+    ]
+  },
+  {
+    "name": "Sunglasses",
+    "slug": "sunglasses",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Campus Event Merchandise",
+      "Community Outreach Products",
+      "Company Event Merchandise",
+      "Employee Recognition Merchandise",
+      "Event Merchandise",
+      "Fundraising Merchandise",
+      "Mission Trip Merchandise",
+      "Networking Event Merchandise",
+      "Registration Kits",
+      "Sponsor Merchandise",
+      "Student Orientation Kits",
+      "Trade Show Merchandise",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Sweaters",
+    "slug": "sweaters",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Company Apparel",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Fundraising Merchandise",
+      "Mission Trip Merchandise",
+      "Student Orientation Kits",
+      "VIP Attendee Packages"
+    ]
+  },
+  {
+    "name": "T-Shirts",
+    "slug": "t-shirts",
+    "solutions": [
+      "Churches & Ministries",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Event Merchandise",
+      "Fundraising Merchandise",
+      "Student Orientation Kits",
+      "Vacation Bible School Kits",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Table Covers",
+    "slug": "table-covers",
+    "solutions": [
+      "Conferences & Events",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Company Event Merchandise",
+      "Event Signage",
+      "Trade Show Merchandise"
+    ]
+  },
+  {
+    "name": "Tech Accessories",
+    "slug": "tech-accessories",
+    "solutions": [
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Employee Recognition Merchandise"
+    ]
+  },
+  {
+    "name": "Thank-You Merchandise",
+    "slug": "thank-you-merchandise",
+    "solutions": [
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Donor Appreciation Merchandise"
+    ]
+  },
+  {
+    "name": "Tote Bags",
+    "slug": "tote-bags",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Campus Event Merchandise",
+      "Community Outreach Products",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Donor Appreciation Merchandise",
+      "Evangelism Giveaways",
+      "Event Merchandise",
+      "Fundraising Merchandise",
+      "Graduation Merchandise",
+      "Ministry Appreciation Gifts",
+      "Networking Event Merchandise",
+      "Registration Kits",
+      "Sponsor Merchandise",
+      "Student Organization Apparel",
+      "Student Orientation Kits",
+      "Trade Show Merchandise",
+      "VIP Attendee Packages",
+      "Volunteer Apparel",
+      "Volunteer Appreciation",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Tumblers",
+    "slug": "tumblers",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Alumni Merchandise",
+      "Client Appreciation Merchandise",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Corporate Gifting Solutions",
+      "Donor Appreciation Merchandise",
+      "Employee Recognition Merchandise",
+      "Fundraising Merchandise",
+      "Graduation Merchandise",
+      "Ministry Appreciation Gifts",
+      "Networking Event Merchandise",
+      "Speaker Merchandise",
+      "VIP Attendee Packages",
+      "Volunteer Appreciation"
+    ]
+  },
+  {
+    "name": "Water Bottles",
+    "slug": "water-bottles",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Campus Event Merchandise",
+      "Community Outreach Products",
+      "Company Event Merchandise",
+      "Employee Onboarding Kits",
+      "Evangelism Giveaways",
+      "Event Merchandise",
+      "Mission Trip Merchandise",
+      "Registration Kits",
+      "Sponsor Merchandise",
+      "Student Organization Apparel",
+      "Student Orientation Kits",
+      "Trade Show Merchandise",
+      "Vacation Bible School Kits",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Window Decals",
+    "slug": "window-decals",
+    "solutions": [
+      "Conferences & Events"
+    ],
+    "subsections": [
+      "Event Signage"
+    ]
+  },
+  {
+    "name": "Wireless Chargers",
+    "slug": "wireless-chargers",
+    "solutions": [
+      "Conferences & Events",
+      "Corporate & Businesses"
+    ],
+    "subsections": [
+      "Client Appreciation Merchandise",
+      "Corporate Gifting Solutions",
+      "VIP Attendee Packages"
+    ]
+  },
+  {
+    "name": "Wristbands",
+    "slug": "wristbands",
+    "solutions": [
+      "Churches & Ministries",
+      "Conferences & Events",
+      "Corporate & Businesses",
+      "Nonprofits & Community Organizations",
+      "Schools & Universities"
+    ],
+    "subsections": [
+      "Awareness Campaigns",
+      "Campus Event Merchandise",
+      "Company Event Merchandise",
+      "Conference Merchandise",
+      "Evangelism Giveaways",
+      "Event Merchandise",
+      "Fundraising Merchandise",
+      "Networking Event Merchandise",
+      "Registration Kits",
+      "Student Organization Apparel",
+      "Vacation Bible School Kits",
+      "Youth Ministry Merchandise"
+    ]
+  },
+  {
+    "name": "Yard Signs",
+    "slug": "yard-signs",
+    "solutions": [
+      "Nonprofits & Community Organizations"
+    ],
+    "subsections": [
+      "Awareness Campaigns"
+    ]
+  }
+]

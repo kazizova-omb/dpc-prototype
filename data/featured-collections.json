@@ -1,0 +1,44 @@
+[
+  {
+    "id": "conference",
+    "title": "Conference essentials",
+    "description": "Branded tote, journal, water bottle, lanyard — designed for attendee experience",
+    "color_from": "#8B4A2B",
+    "color_to": "#5A2E1A"
+  },
+  {
+    "id": "welcome",
+    "title": "Student welcome kits",
+    "description": "Orientation essentials that build connection from day one",
+    "color_from": "#3A4A6E",
+    "color_to": "#1F2A45"
+  },
+  {
+    "id": "church",
+    "title": "Church event merchandise",
+    "description": "Curated for ministry conferences, retreats, and outreach events",
+    "color_from": "#2D5F3F",
+    "color_to": "#1A3A26"
+  },
+  {
+    "id": "corporate",
+    "title": "Corporate branding",
+    "description": "Premium merchandise for client appreciation and employee recognition",
+    "color_from": "#4A4A4A",
+    "color_to": "#2A2A2A"
+  },
+  {
+    "id": "volunteer",
+    "title": "Volunteer appreciation",
+    "description": "Recognition merchandise for the people who make events possible",
+    "color_from": "#6B3A52",
+    "color_to": "#3F2030"
+  },
+  {
+    "id": "bundle",
+    "title": "Event merchandise bundles",
+    "description": "Strategically grouped solutions for any event type or scale",
+    "color_from": "#C9A961",
+    "color_to": "#8B7340"
+  }
+]

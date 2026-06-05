@@ -1,0 +1,198 @@
+{
+  "site_name": "Double Portion Commerce",
+  "site_tagline": "Commerce",
+  "site_description": "Factory-direct customized merchandising solutions designed to maximize branding impact while making wise use of your budget.",
+  "contact_email": "sales@doubleportionusa.com",
+  "homepage": {
+    "hero_eyebrow": "Strategic merchandising solutions",
+    "hero_headline_part1": "Factory-direct merchandise",
+    "hero_headline_accent": "designed for impact",
+    "hero_lead": "Strategic merchandise solutions designed to maximize branding impact while simplifying the sourcing process. Built around consultation, not transactions.",
+    "hero_visual_number": "20%",
+    "hero_visual_label": "of profits to ministries & charity",
+    "hero_visual_quote": "Customized merchandise should do more than place a logo on a product.",
+    "value_bar": [
+      {
+        "label": "Factory-direct sourcing",
+        "sub": "Lower cost, scalable production"
+      },
+      {
+        "label": "Strategic guidance",
+        "sub": "Consultation, not transactions"
+      },
+      {
+        "label": "Budget optimization",
+        "sub": "Maximum branding impact"
+      },
+      {
+        "label": "Purpose-driven",
+        "sub": "Long-term partnerships"
+      }
+    ],
+    "solutions_section_eyebrow": "Solutions",
+    "solutions_section_title": "Curated for the way you work",
+    "solutions_section_lead": "Whether ministry conference, school orientation, or corporate launch — we tailor merchandising strategy to your organization's purpose and audience.",
+    "why_eyebrow": "Why DPC",
+    "why_title": "More than a vendor",
+    "why_lead": "We're a strategic merchandising partner — guiding organizations through factory-direct sourcing, curated merchandise solutions, and relationship-driven consultation.",
+    "why_items": [
+      {
+        "num": "01",
+        "title": "Factory-direct pricing",
+        "body": "Scalable production capabilities with better pricing at volume. Flexible manufacturing options across product categories."
+      },
+      {
+        "num": "02",
+        "title": "Strategic guidance",
+        "body": "We recommend products based on your goals and budget — focusing on branding effectiveness, not catalog volume."
+      },
+      {
+        "num": "03",
+        "title": "Relationship-driven",
+        "body": "Built around consultation. Most projects begin with a discovery conversation to understand the mission behind the merchandise."
+      }
+    ],
+    "partners_eyebrow": "Trusted by organizations that value stewardship, branding, and impact",
+    "testimonials_eyebrow": "Client stories",
+    "testimonials_title": "The partnership in their words",
+    "featured_eyebrow": "Featured inspiration",
+    "featured_title": "Curated merchandise collections",
+    "featured_lead": "Strategically assembled merchandise bundles built around the goals of specific event types.",
+    "cta_strip_title": "Ready to start your project?",
+    "cta_strip_lead": "Tell us about your goals, timeline, and budget. We'll connect with you to explore ideas, sourcing options, and recommendations designed to maximize your impact.",
+    "cta_strip_button": "Begin the conversation"
+  },
+  "solutions_page": {
+    "eyebrow": "Solutions",
+    "title": "Strategic merchandising for every organization",
+    "lead": "Choose the category that matches your organization. Each is built around the specific goals, audiences, and branding contexts of that sector."
+  },
+  "catalog_page": {
+    "eyebrow": "Catalog",
+    "title": "Explore merchandise",
+    "lead": "Browse curated merchandise types organized by solution and use case. Save items to your quote request — we'll handle sourcing details together.",
+    "filter_solution_label": "Solution",
+    "filter_subsection_label": "Subsection",
+    "filter_all_solutions": "All solutions",
+    "filter_all_subsections": "All subsections"
+  },
+  "about_page": {
+    "eyebrow": "Our story",
+    "title": "Customized merchandise should create meaningful impact",
+    "lead": "Double Portion Commerce was founded on a simple belief: merchandise should do more than place a logo on a product — it should help organizations create lasting impact.",
+    "intro_quote": "Many organizations were forced to choose between high pricing, overwhelming catalogs, limited strategic guidance, or transactional vendors. We believed there should be a better approach.",
+    "body_paragraphs": [
+      "As we observed the merchandising industry, we noticed that many organizations were forced to choose between high pricing, overwhelming product catalogs, limited strategic guidance, or transactional vendors focused only on completing orders. Too often, ministries, schools, nonprofits, conferences, and growing businesses invested significant budgets into merchandise without receiving thoughtful recommendations or long-term partnership support.",
+      "That vision became the foundation of Double Portion Commerce.",
+      "Rather than operating as a traditional promotional products supplier, Double Portion Commerce was created to become a strategic merchandising partner — helping organizations navigate customized merchandise with greater clarity, stewardship, and purpose.",
+      "Through factory-direct sourcing, curated merchandise solutions, strategic branding guidance, and relationship-driven consultation, we help organizations create experiences that feel intentional, organized, and impactful.",
+      "We intentionally designed our business around consultation rather than simple transactions because we believe the best merchandise solutions come from understanding the mission behind the project — not simply supplying products from a catalog.",
+      "Whether it is a ministry conference, school orientation, nonprofit campaign, corporate event, or community outreach initiative, our goal is to help organizations create stronger connections, greater engagement, and lasting impressions through strategic customized merchandising solutions.",
+      "At the center of our business is a commitment to stewardship, long-term relationships, and purpose-driven commerce. We strive to build a company that not only serves clients well, but also creates meaningful impact beyond ourselves."
+    ],
+    "mission": "To help organizations create meaningful impact through strategic customized merchandising solutions.",
+    "vision": "To become a trusted global merchandising partner for organizations seeking purposeful and impactful branding solutions."
+  },
+  "contact_page": {
+    "eyebrow": "Get in touch",
+    "title": "Start a conversation",
+    "lead": "Have a project in mind, or just want to learn more about how we work? We'd love to hear from you.",
+    "email_label": "Email",
+    "best_for_quotes_label": "Best for quotes",
+    "response_time_label": "Response time",
+    "response_time_value": "Within 1 business day",
+    "form_title": "Send us a message"
+  },
+  "quote_page": {
+    "eyebrow": "Quote request",
+    "title": "Let's start your project",
+    "lead": "Tell us about your project, timeline, and budget. We'll connect with you to explore ideas, sourcing options, and recommendations designed to maximize your impact while making wise use of your budget.",
+    "process_panel_title": "What happens next",
+    "process_steps": [
+      {
+        "num": 1,
+        "title": "We review your request",
+        "desc": "Your project goals, timeline, requirements, and budget."
+      },
+      {
+        "num": 2,
+        "title": "We contact you within 1 business day",
+        "desc": "A team member reaches out to learn more about your project."
+      },
+      {
+        "num": 3,
+        "title": "We schedule a discovery conversation",
+        "desc": "Goals, audience, budget, timeline, possibilities."
+      },
+      {
+        "num": 4,
+        "title": "We develop recommendations",
+        "desc": "Product options, decoration methods, sourcing strategies."
+      },
+      {
+        "num": 5,
+        "title": "We present your customized quote",
+        "desc": "Product recommendations, strategic guidance, pricing."
+      },
+      {
+        "num": 6,
+        "title": "We follow up if needed",
+        "desc": "Refine recommendations and ensure alignment."
+      }
+    ],
+    "timeline_info_title": "Production & shipping guidance",
+    "timeline_info_body": "For most projects, we recommend allowing at least 8+ weeks for production and ocean freight to achieve the most cost-effective pricing. Projects requiring air freight typically require a minimum lead time of 4+ weeks and will increase shipping costs. Need your items sooner? Let us know your required in-hand date and we'll evaluate available options.",
+    "privacy_notice": "By submitting this form, you consent to Double Portion Commerce contacting you regarding your project inquiry and merchandising solutions. Your information will be used solely to respond to your request and provide project-related communication. We do not sell, rent, or share your personal information with third parties.",
+    "cart_info_title": "Why we ask for item budgets",
+    "cart_info_body": "Providing an item budget helps us recommend the appropriate product quality, sourcing strategy, decoration method, and shipping solution for each product.",
+    "submit_button": "Begin the conversation",
+    "submit_features": [
+      "Response within 1 business day",
+      "Budget-optimized recommendations",
+      "Structured production planning"
+    ]
+  },
+  "footer": {
+    "company_description": "Factory-direct customized merchandising solutions designed to maximize branding impact while making wise use of your budget.",
+    "solutions_links": [
+      {
+        "label": "All solutions",
+        "target": "solutions"
+      },
+      {
+        "label": "Browse catalog",
+        "target": "catalog"
+      },
+      {
+        "label": "Request a quote",
+        "target": "quote"
+      }
+    ],
+    "company_links": [
+      {
+        "label": "About",
+        "target": "about"
+      },
+      {
+        "label": "Contact",
+        "target": "contact"
+      },
+      {
+        "label": "How we work",
+        "target": "#"
+      }
+    ],
+    "legal_links": [
+      {
+        "label": "Privacy policy",
+        "target": "#"
+      },
+      {
+        "label": "Terms of service",
+        "target": "#"
+      }
+    ],
+    "copyright": "© 2026 Double Portion Commerce. All rights reserved.",
+    "tagline_bottom": "20% of profits support ministries & charitable organizations"
+  }
+}

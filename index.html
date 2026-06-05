@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Double Portion Commerce — Strategic Merchandising Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ==================================================================
+     DPC Website — WordPress-ready prototype
+     ==================================================================
+
+     STRUCTURE OVERVIEW
+
+     This single-page prototype is organized into sections that mirror
+     the WordPress template structure recommended for the final build:
+
+       [ ===== HEADER PARTIAL ===== ]       => header.php
+       [ ===== PAGE: home ===== ]           => front-page.php
+       [ ===== PAGE: solutions ===== ]      => page-templates/solutions.php
+       [ ===== PAGE: solution-detail ===== ] => single-solution.php
+       [ ===== PAGE: catalog ===== ]        => page-templates/catalog.php
+       [ ===== PAGE: quote ===== ]          => page-templates/quote.php
+       [ ===== PAGE: about ===== ]          => page-templates/about.php
+       [ ===== PAGE: contact ===== ]        => page-templates/contact.php
+       [ ===== FOOTER PARTIAL ===== ]       => footer.php
+
+     CONTENT DATA SOURCES (all in /data/*.json)
+       solutions.json            => "Solution" Custom Post Type
+       items.json                => "Merchandise Item" Custom Post Type
+       testimonials.json         => "Testimonial" Custom Post Type
+       featured-collections.json => "Collection" Custom Post Type
+       partners.json             => "Partner" Custom Post Type
+       site-copy.json            => ACF Options / Customizer settings
+
+     ELEMENTS WITH data-* ATTRIBUTES
+       data-copy="..."   - text from site-copy.json (replace with PHP)
+       data-nav="..."    - nav menu marker (replace with menu_class_callback)
+       data-cat="..."    - solution category identifier
+       data-collection="..." - featured collection identifier
+       data-cart-index="..." - cart item index (for cart manipulation)
+       data-item-name="..."  - merchandise item name (used by cart logic)
+
+     ================================================================== -->
+
+
+<!-- Demo banner — REMOVE on WordPress port -->
+<div class="demo-banner">
+  <strong>Prototype preview</strong> — Double Portion Commerce website concept · interactive demo for review
+</div>
+
+
+<!-- ===================================================================
+     ===== HEADER PARTIAL =====
+     WordPress: This becomes header.php
+     Nav menu: wp_nav_menu(['theme_location' => 'primary'])
+     =================================================================== -->
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="navigate('home')">
+      <span data-copy="site_name">Double Portion</span> <span data-copy="site_tagline">Commerce</span>
+    </div>
+    <nav class="nav">
+      <a onclick="navigate('home')" data-nav="home">Home</a>
+      <a onclick="navigate('solutions')" data-nav="solutions">Solutions</a>
+      <a onclick="navigate('catalog')" data-nav="catalog">Catalog</a>
+      <a onclick="navigate('about')" data-nav="about">About</a>
+      <a onclick="navigate('contact')" data-nav="contact">Contact</a>
+      <button class="cart-pill empty" onclick="navigate('quote')" id="cartPill">
+        <span id="cartCount">0</span> in quote
+      </button>
+    </nav>
+  </div>
+</header>
+
+
+<!-- ===================================================================
+     ===== PAGE: HOME =====
+     WordPress: front-page.php
+     =================================================================== -->
+<div class="page active" id="page-home">
+
+  <!-- ----- HERO SECTION ----- -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="eyebrow" data-copy="homepage.hero_eyebrow">Strategic merchandising solutions</div>
+        <h1>
+          <span data-copy="homepage.hero_headline_part1">Factory-direct merchandise</span>
+          <span class="accent" data-copy="homepage.hero_headline_accent">designed for impact</span>
+        </h1>
+        <p class="lead" data-copy="homepage.hero_lead">Strategic merchandise solutions designed to maximize branding impact while simplifying the sourcing process.</p>
+        <div class="hero-cta">
+          <a class="btn btn-arrow" onclick="navigate('solutions')">Explore solutions</a>
+          <a class="btn btn-outline btn-arrow" onclick="navigate('quote')">Start your project</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-content">
+          <div class="number" data-copy="homepage.hero_visual_number">20%</div>
+          <div class="label" data-copy="homepage.hero_visual_label">of profits to ministries &amp; charity</div>
+        </div>
+        <div class="hero-visual-quote" data-copy="homepage.hero_visual_quote">Customized merchandise should do more than place a logo on a product.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----- VALUE BAR (4-column quick benefits) ----- -->
+  <!-- WP-DATA: Loop value_bar from site-copy.json (4 fixed slots) -->
+  <div class="value-bar">
+    <div class="container value-bar-inner">
+      <div class="value-item">
+        <span class="marker">→</span>
+        <div>
+          <div class="label">Factory-direct sourcing</div>
+          <div class="sub">Lower cost, scalable production</div>
+        </div>
+      </div>
+      <div class="value-item">
+        <span class="marker">→</span>
+        <div>
+          <div class="label">Strategic guidance</div>
+          <div class="sub">Consultation, not transactions</div>
+        </div>
+      </div>
+      <div class="value-item">
+        <span class="marker">→</span>
+        <div>
+          <div class="label">Budget optimization</div>
+          <div class="sub">Maximum branding impact</div>
+        </div>
+      </div>
+      <div class="value-item">
+        <span class="marker">→</span>
+        <div>
+          <div class="label">Purpose-driven</div>
+          <div class="sub">Long-term partnerships</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ----- SOLUTIONS PREVIEW (5 category cards) ----- -->
+  <!-- WP-LOOP: WP_Query over Solution CPT, post_per_page=5 -->
+  <section class="solutions-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="homepage.solutions_section_eyebrow">Solutions</div>
+        <h2 data-copy="homepage.solutions_section_title">Curated for the way you work</h2>
+        <p data-copy="homepage.solutions_section_lead">Whether ministry conference, school orientation, or corporate launch.</p>
+      </div>
+      <!-- Cards populated by main.js from solutions.json -->
+      <div class="solutions-grid" id="solutionsGrid" data-wp-loop="solutions"></div>
+    </div>
+  </section>
+
+  <!-- ----- WHY CHOOSE DPC ----- -->
+  <!-- WP-DATA: 3 fixed items from site-copy.json -->
+  <section class="why-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="homepage.why_eyebrow">Why DPC</div>
+        <h2 data-copy="homepage.why_title">More than a vendor</h2>
+        <p data-copy="homepage.why_lead">We're a strategic merchandising partner.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <span class="num">01</span>
+          <h4>Factory-direct pricing</h4>
+          <p>Scalable production capabilities with better pricing at volume. Flexible manufacturing options across product categories.</p>
+        </div>
+        <div class="why-item">
+          <span class="num">02</span>
+          <h4>Strategic guidance</h4>
+          <p>We recommend products based on your goals and budget — focusing on branding effectiveness, not catalog volume.</p>
+        </div>
+        <div class="why-item">
+          <span class="num">03</span>
+          <h4>Relationship-driven</h4>
+          <p>Built around consultation. Most projects begin with a discovery conversation to understand the mission behind the merchandise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----- TRUSTED PARTNERS (logo slider) ----- -->
+  <!-- WP-LOOP: WP_Query over Partner CPT -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="eyebrow" data-copy="homepage.partners_eyebrow">Trusted by organizations that value stewardship, branding, and impact</div>
+      <!-- Populated by main.js from partners.json -->
+      <div class="partners-grid" data-wp-loop="partners"></div>
+    </div>
+  </section>
+
+  <!-- ----- TESTIMONIALS ----- -->
+  <!-- WP-LOOP: WP_Query over Testimonial CPT -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="homepage.testimonials_eyebrow">Client stories</div>
+        <h2 data-copy="homepage.testimonials_title">The partnership in their words</h2>
+      </div>
+      <!-- Populated by main.js from testimonials.json -->
+      <div class="testimonials-grid" data-wp-loop="testimonials"></div>
+    </div>
+  </section>
+
+  <!-- ----- FEATURED INSPIRATION (curated collections) ----- -->
+  <!-- WP-LOOP: WP_Query over Featured Collection CPT -->
+  <section class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="homepage.featured_eyebrow">Featured inspiration</div>
+        <h2 data-copy="homepage.featured_title">Curated merchandise collections</h2>
+        <p data-copy="homepage.featured_lead">Strategically assembled merchandise bundles.</p>
+      </div>
+      <!-- Populated by main.js from featured-collections.json -->
+      <div class="featured-grid" data-wp-loop="featured-collections"></div>
+    </div>
+  </section>
+
+  <!-- ----- CTA STRIP (full-width call to action) ----- -->
+  <section class="cta-strip">
+    <div class="container">
+      <h2 data-copy="homepage.cta_strip_title">Ready to start your project?</h2>
+      <p data-copy="homepage.cta_strip_lead">Tell us about your goals, timeline, and budget.</p>
+      <a class="btn btn-arrow" onclick="navigate('quote')" data-copy="homepage.cta_strip_button">Begin the conversation</a>
+    </div>
+  </section>
+
+</div>
+<!-- ===== END PAGE: HOME ===== -->
+
+
+<!-- ===================================================================
+     ===== PAGE: SOLUTIONS LISTING =====
+     WordPress: page-templates/solutions.php
+     =================================================================== -->
+<div class="page" id="page-solutions">
+  <section class="hero" style="padding: 5rem 0 3rem;">
+    <div class="container" style="text-align: center;">
+      <div class="eyebrow" data-copy="solutions_page.eyebrow">Solutions</div>
+      <h1 style="margin: 1rem auto 1.5rem; max-width: 700px;" data-copy="solutions_page.title">Strategic merchandising for every organization</h1>
+      <p class="lead" style="margin: 0 auto; max-width: 600px;" data-copy="solutions_page.lead">Choose the category that matches your organization.</p>
+    </div>
+  </section>
+  <section style="padding-top: 2rem;">
+    <div class="container">
+      <!-- WP-LOOP: WP_Query over Solution CPT, full list -->
+      <div class="solutions-grid" id="solutionsGridFull" data-wp-loop="solutions"></div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: SOLUTION DETAIL =====
+     WordPress: single-solution.php (CPT single template)
+     Renders one Solution post with hero + approach + subsections pills
+     =================================================================== -->
+<div class="page" id="page-solution-detail">
+  <div class="solution-page-hero" id="solHero">
+    <div class="container">
+      <div class="eyebrow" id="solEyebrow">Solution</div>
+      <h1 id="solTitle">Solution title</h1>
+      <p class="lead" id="solLead">Lead text</p>
+      <a class="btn btn-arrow" id="solCta" onclick="navigateToCatalogFor()">Browse merchandise</a>
+    </div>
+  </div>
+  <div class="solution-page-detail">
+    <div class="container">
+      <div class="columns">
+        <div class="solution-detail-text">
+          <h2>Our approach</h2>
+          <p id="solApproach"></p>
+        </div>
+        <div>
+          <h3 style="font-family: var(--font-serif); margin-bottom: 1rem;">What we typically cover</h3>
+          <div class="subsection-pills" id="solSubsections"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: CATALOG =====
+     WordPress: page-templates/catalog.php
+     Renders all "Merchandise Item" CPT entries with client-side filters
+     =================================================================== -->
+<div class="page" id="page-catalog">
+  <section class="catalog-page">
+    <div class="container">
+      <div class="catalog-header">
+        <div class="eyebrow" data-copy="catalog_page.eyebrow">Catalog</div>
+        <h1 data-copy="catalog_page.title">Explore merchandise</h1>
+        <p data-copy="catalog_page.lead">Browse curated merchandise types organized by solution and use case.</p>
+      </div>
+
+      <!-- Filters: solution + subsection -->
+      <div class="catalog-filters">
+        <div class="filter-group">
+          <label for="filterSolution" data-copy="catalog_page.filter_solution_label">Solution</label>
+          <select id="filterSolution" onchange="renderCatalog()">
+            <option value="" data-copy="catalog_page.filter_all_solutions">All solutions</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filterSubsection" data-copy="catalog_page.filter_subsection_label">Subsection</label>
+          <select id="filterSubsection" onchange="renderCatalog()">
+            <option value="" data-copy="catalog_page.filter_all_subsections">All subsections</option>
+          </select>
+        </div>
+        <button class="clear-filters" onclick="clearFilters()">Clear filters</button>
+      </div>
+
+      <div class="catalog-meta">
+        <div class="count"><strong id="itemCount">0</strong> merchandise types</div>
+        <div style="font-size: 0.85rem; color: var(--color-text-muted);">Tap any item to save it to your quote request</div>
+      </div>
+
+      <!-- WP-LOOP: WP_Query over Merchandise Item CPT, all items rendered, JS handles filter visibility -->
+      <div class="catalog-grid" id="catalogGrid" data-wp-loop="items"></div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: QUOTE REQUEST =====
+     WordPress: page-templates/quote.php
+     Form fields are static HTML. Cart is JS-driven (see quote-cart.js).
+     Submission: WP AJAX endpoint sends email + saves to "Quote" CPT.
+     =================================================================== -->
+<div class="page" id="page-quote">
+  <section class="quote-page">
+    <div class="container">
+
+      <div class="quote-page-header">
+        <div class="eyebrow" data-copy="quote_page.eyebrow">Quote request</div>
+        <h1 data-copy="quote_page.title">Let's start your project</h1>
+        <p data-copy="quote_page.lead">Tell us about your project, timeline, and budget.</p>
+      </div>
+
+      <div class="quote-layout">
+
+        <!-- ----- FORM ----- -->
+        <form class="quote-form" id="quoteForm" onsubmit="submitQuote(event)">
+
+          <!-- Section 1: Requester Information -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">1</span>
+              <h3>Requester information</h3>
+            </div>
+            <div class="field">
+              <label for="businessTitle">Business title</label>
+              <div class="helper">President, Executive Director, Pastor, Principal, Marketing Manager, Event Coordinator, Purchasing Manager, Volunteer Coordinator</div>
+              <input type="text" id="businessTitle" placeholder="Your role">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label>Full name <span class="required">*</span></label>
+                <input type="text" id="fullName" required>
+              </div>
+              <div class="field">
+                <label>Organization name <span class="required">*</span></label>
+                <input type="text" id="orgName" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label>Email address <span class="required">*</span></label>
+                <input type="email" id="email" required>
+              </div>
+              <div class="field">
+                <label>Phone number <span class="required">*</span></label>
+                <input type="tel" id="phone" required>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Project Details -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">2</span>
+              <h3>Project details</h3>
+            </div>
+            <div class="field">
+              <label>Products needed <span class="required">*</span></label>
+              <div class="helper">What products or merchandise are you interested in? (T-Shirts, Polos, Quarter Zips, Pens, Notebooks, Stickers, Drinkware, Bags, Lanyards, Awards, Trade Show Items, Custom Products)</div>
+              <textarea id="productsNeeded" required></textarea>
+            </div>
+            <div class="field">
+              <label>Estimated quantities <span class="required">*</span></label>
+              <div class="helper">Provide estimated quantities for each item (e.g., 250 T-Shirts, 500 Pens, 1,000 Stickers, 100 Tote Bags)</div>
+              <textarea id="quantities" required></textarea>
+            </div>
+            <div class="field">
+              <label>Desired customization</label>
+              <div class="helper">Screen Printing, Embroidery, Full-Color Printing, Laser Engraving, Custom Packaging, Individual Naming, Not Sure Yet</div>
+              <textarea id="customization"></textarea>
+            </div>
+            <div class="field">
+              <label>Tell us about your project</label>
+              <div class="helper">Event name, organization mission, project goals, audience information, branding objectives, previous merchandise experience, special requirements. Don't see something in our catalog? Tell us what you're looking for — we specialize in custom sourcing solutions.</div>
+              <textarea id="projectStory" class="large"></textarea>
+            </div>
+          </div>
+
+          <!-- Section 3: Quote Cart (DYNAMIC — JS-driven) -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">3</span>
+              <h3>Quote cart</h3>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 1rem;">Products saved from the website appear here. You can review, adjust quantities, set per-item budgets, and add notes for each item.</p>
+
+            <!-- Cart container — populated by quote-cart.js -->
+            <div class="quote-cart-block" id="quoteCartBlock"></div>
+
+            <button type="button" class="add-custom-btn" onclick="openCustomModal()">+ Add another item manually</button>
+
+            <div class="cart-info-box">
+              <strong data-copy="quote_page.cart_info_title">Why we ask for item budgets</strong>
+              <span data-copy="quote_page.cart_info_body">Providing an item budget helps us recommend the appropriate product quality, sourcing strategy, decoration method, and shipping solution for each product.</span>
+            </div>
+          </div>
+
+          <!-- Section 4: In-Hand Date -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">4</span>
+              <h3>Required in-hand date</h3>
+            </div>
+            <div class="field">
+              <label>When do you need your merchandise delivered? <span class="required">*</span></label>
+              <div class="helper">This is the date you need your merchandise delivered to its final destination.</div>
+              <input type="date" id="inHandDate" required>
+            </div>
+            <div class="timeline-info">
+              <strong data-copy="quote_page.timeline_info_title">Production &amp; shipping guidance</strong>
+              <span data-copy="quote_page.timeline_info_body">For most projects, we recommend allowing at least 8+ weeks for production and ocean freight to achieve the most cost-effective pricing.</span>
+            </div>
+          </div>
+
+          <!-- Section 5: Shipping -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">5</span>
+              <h3>Shipping destination</h3>
+            </div>
+            <div class="helper" style="margin-bottom: 1rem;">Shipping destination helps us estimate freight options, transit times, and project feasibility.</div>
+            <div class="field">
+              <label>Street address <span class="required">*</span></label>
+              <input type="text" id="addrStreet" required>
+            </div>
+            <div class="field-row-3">
+              <div class="field">
+                <label>City <span class="required">*</span></label>
+                <input type="text" id="addrCity" required>
+              </div>
+              <div class="field">
+                <label>State / Province <span class="required">*</span></label>
+                <input type="text" id="addrState" required>
+              </div>
+              <div class="field">
+                <label>Zip / Postal code <span class="required">*</span></label>
+                <input type="text" id="addrZip" required>
+              </div>
+            </div>
+            <div class="field">
+              <label>Country <span class="required">*</span></label>
+              <input type="text" id="addrCountry" required value="United States">
+            </div>
+          </div>
+
+          <!-- Section 6: Budget -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">6</span>
+              <h3>Project budget</h3>
+            </div>
+            <div class="field">
+              <label>What budget have you allocated for this project? <span class="required">*</span></label>
+              <div class="helper">This helps us recommend the most effective products, sourcing options, decoration methods, and branding solutions within your available resources.</div>
+              <div class="budget-input-wrap">
+                <input type="number" id="totalBudget" required min="0" step="100" placeholder="0">
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 7: Logo Upload -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">7</span>
+              <h3>Logo / artwork</h3>
+            </div>
+            <div class="field">
+              <label>Upload logo or artwork (optional)</label>
+              <div class="helper">Accepted formats: PNG, JPG, PDF, AI, EPS. Providing artwork helps us prepare more accurate recommendations and mockups during the discovery process.</div>
+              <!-- WP-FILE: In WordPress, use wp_handle_upload() server-side to process this file -->
+              <input type="file" id="logoUpload" accept=".png,.jpg,.jpeg,.pdf,.ai,.eps">
+            </div>
+          </div>
+
+          <!-- Section 8: Additional Notes -->
+          <div class="form-section">
+            <div class="form-section-header">
+              <span class="num">8</span>
+              <h3>Additional notes</h3>
+            </div>
+            <div class="field">
+              <label>Anything else we should know?</label>
+              <div class="helper">Preferred products, timeline concerns, shipping requirements, special requests, questions for our team.</div>
+              <textarea id="additionalNotes" class="large"></textarea>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="submit-section">
+            <button type="submit" class="submit-btn btn-arrow" data-copy="quote_page.submit_button">Begin the conversation</button>
+            <div class="submit-features">
+              <span>Response within 1 business day</span>
+              <span>Budget-optimized recommendations</span>
+              <span>Structured production planning</span>
+            </div>
+            <div class="privacy-notice" data-copy="quote_page.privacy_notice">
+              By submitting this form, you consent to Double Portion Commerce contacting you regarding your project inquiry.
+            </div>
+          </div>
+        </form>
+
+        <!-- ----- RIGHT-SIDE PANEL: WHAT HAPPENS NEXT ----- -->
+        <!-- WP-DATA: Loop process_steps from site-copy.json (6 items) -->
+        <aside class="quote-side-panel">
+          <h4 data-copy="quote_page.process_panel_title">What happens next</h4>
+          <div class="process-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-title">We review your request</div>
+              <div class="step-desc">Your project goals, timeline, requirements, and budget.</div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-title">We contact you within 1 business day</div>
+              <div class="step-desc">A team member reaches out to learn more about your project.</div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-title">We schedule a discovery conversation</div>
+              <div class="step-desc">Goals, audience, budget, timeline, possibilities.</div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <div class="step-title">We develop recommendations</div>
+              <div class="step-desc">Product options, decoration methods, sourcing strategies.</div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">5</div>
+            <div class="step-content">
+              <div class="step-title">We present your customized quote</div>
+              <div class="step-desc">Product recommendations, strategic guidance, pricing.</div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">6</div>
+            <div class="step-content">
+              <div class="step-title">We follow up if needed</div>
+              <div class="step-desc">Refine recommendations and ensure alignment.</div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: ABOUT =====
+     WordPress: page-templates/about.php
+     All copy from site-copy.json -> about_page object
+     =================================================================== -->
+<div class="page" id="page-about">
+  <section class="about-hero">
+    <div class="container">
+      <div class="eyebrow" data-copy="about_page.eyebrow">Our story</div>
+      <h1 data-copy="about_page.title">Customized merchandise should create meaningful impact</h1>
+      <p class="lead" data-copy="about_page.lead">Double Portion Commerce was founded on a simple belief.</p>
+    </div>
+  </section>
+  <section class="about-content">
+    <div class="container-narrow">
+      <p class="intro" data-copy="about_page.intro_quote">Many organizations were forced to choose between high pricing and limited strategic guidance.</p>
+
+      <!-- WP-LOOP: Loop about_page.body_paragraphs (array of strings) -->
+      <p>As we observed the merchandising industry, we noticed that many organizations were forced to choose between high pricing, overwhelming product catalogs, limited strategic guidance, or transactional vendors focused only on completing orders. Too often, ministries, schools, nonprofits, conferences, and growing businesses invested significant budgets into merchandise without receiving thoughtful recommendations or long-term partnership support.</p>
+      <p>That vision became the foundation of Double Portion Commerce.</p>
+      <p>Rather than operating as a traditional promotional products supplier, Double Portion Commerce was created to become a strategic merchandising partner — helping organizations navigate customized merchandise with greater clarity, stewardship, and purpose.</p>
+      <p>Through factory-direct sourcing, curated merchandise solutions, strategic branding guidance, and relationship-driven consultation, we help organizations create experiences that feel intentional, organized, and impactful.</p>
+      <p>We intentionally designed our business around consultation rather than simple transactions because we believe the best merchandise solutions come from understanding the mission behind the project — not simply supplying products from a catalog.</p>
+      <p>Whether it is a ministry conference, school orientation, nonprofit campaign, corporate event, or community outreach initiative, our goal is to help organizations create stronger connections, greater engagement, and lasting impressions through strategic customized merchandising solutions.</p>
+      <p>At the center of our business is a commitment to stewardship, long-term relationships, and purpose-driven commerce. We strive to build a company that not only serves clients well, but also creates meaningful impact beyond ourselves.</p>
+    </div>
+  </section>
+  <section class="mission-vision">
+    <div class="container">
+      <div class="mission-vision-grid">
+        <div class="mv-item">
+          <div class="eyebrow">Mission</div>
+          <p data-copy="about_page.mission">To help organizations create meaningful impact through strategic customized merchandising solutions.</p>
+        </div>
+        <div class="mv-item">
+          <div class="eyebrow">Vision</div>
+          <p data-copy="about_page.vision">To become a trusted global merchandising partner.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: CONTACT =====
+     WordPress: page-templates/contact.php
+     Contact form: standard Contact Form 7 or Gravity Forms shortcode
+     =================================================================== -->
+<div class="page" id="page-contact">
+  <section class="contact-page">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="eyebrow" data-copy="contact_page.eyebrow">Get in touch</div>
+          <h1 style="margin-top: 1rem;" data-copy="contact_page.title">Start a conversation</h1>
+          <p class="lead" data-copy="contact_page.lead">Have a project in mind, or want to learn more about how we work?</p>
+
+          <div class="contact-detail">
+            <div class="label" data-copy="contact_page.email_label">Email</div>
+            <div class="value" data-copy="contact_email">sales@doubleportionusa.com</div>
+          </div>
+          <div class="contact-detail">
+            <div class="label" data-copy="contact_page.best_for_quotes_label">Best for quotes</div>
+            <div class="value"><a onclick="navigate('quote')" style="color: var(--color-accent); cursor: pointer;">Start your project →</a></div>
+          </div>
+          <div class="contact-detail">
+            <div class="label" data-copy="contact_page.response_time_label">Response time</div>
+            <div class="value" data-copy="contact_page.response_time_value">Within 1 business day</div>
+          </div>
+        </div>
+
+        <!-- Contact form — WordPress: replace with [contact-form-7] or [gravityform] -->
+        <div>
+          <div class="quote-side-panel" style="position: static;">
+            <h4 data-copy="contact_page.form_title">Send us a message</h4>
+            <div class="field">
+              <label>Name</label>
+              <input type="text" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input type="email" placeholder="you@email.com">
+            </div>
+            <div class="field">
+              <label>Message</label>
+              <textarea placeholder="How can we help?"></textarea>
+            </div>
+            <button type="button" class="submit-btn" style="width: 100%; justify-content: center;">Send message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== FOOTER PARTIAL =====
+     WordPress: footer.php
+     =================================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span data-copy="site_name">Double Portion</span>
+          <span data-copy="site_tagline">Commerce</span>
+        </div>
+        <p data-copy="footer.company_description">Factory-direct customized merchandising solutions.</p>
+      </div>
+      <!-- WP-MENU: Replace these columns with WP_Nav_Menu for "Footer Solutions", "Footer Company", "Footer Legal" -->
+      <div class="footer-col">
+        <h5>Solutions</h5>
+        <a onclick="navigate('solutions')">All solutions</a>
+        <a onclick="navigate('catalog')">Browse catalog</a>
+        <a onclick="navigate('quote')">Request a quote</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a onclick="navigate('about')">About</a>
+        <a onclick="navigate('contact')">Contact</a>
+        <a>How we work</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a>Privacy policy</a>
+        <a>Terms of service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div data-copy="footer.copyright">© 2026 Double Portion Commerce. All rights reserved.</div>
+      <div data-copy="footer.tagline_bottom">20% of profits support ministries &amp; charitable organizations</div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===================================================================
+     ===== MODAL: Add Custom Item =====
+     WordPress: Keep as-is in footer.php (modal lives outside content area)
+     =================================================================== -->
+<div class="modal-overlay" id="customModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeCustomModal()">×</button>
+    <h3>Add a custom item</h3>
+    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Need something that's not in our catalog? Add it here — we specialize in custom sourcing.</p>
+    <div class="field">
+      <label>Item name <span class="required">*</span></label>
+      <input type="text" id="customName" placeholder="e.g., Custom embroidered patches">
+    </div>
+    <div class="field">
+      <label>Description (optional)</label>
+      <textarea id="customDesc" placeholder="Specifications, sizing, materials, etc."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeCustomModal()">Cancel</button>
+      <button class="btn" onclick="addCustomItem()">Add to quote cart</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+
+<!-- ===================================================================
+     ===== SCRIPTS =====
+     WordPress: enqueue via wp_enqueue_script() in functions.php
+     - assets/quote-cart.js   (cart logic, persists across pages)
+     - assets/main.js         (data loading, navigation, rendering)
+     =================================================================== -->
+<script src="assets/quote-cart.js"></script>
+<script src="assets/main.js"></script>
+
+</body>
+</html>
