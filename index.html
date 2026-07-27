@@ -49,12 +49,6 @@
      ================================================================== -->
 
 
-<!-- Demo banner — REMOVE on WordPress port -->
-<div class="demo-banner">
-  <strong>Prototype preview</strong> — Double Portion Commerce website concept · interactive demo for review
-</div>
-
-
 <!-- ===================================================================
      ===== HEADER PARTIAL =====
      WordPress: This becomes header.php
@@ -63,7 +57,11 @@
 <header class="header">
   <div class="container header-inner">
     <div class="logo" onclick="navigate('home')">
-      <span data-copy="site_name">Double Portion</span> <span data-copy="site_tagline">Commerce</span>
+      <img class="logo-icon" src="assets/images/logo/icon.png" alt="" onerror="this.style.display='none'">
+      <div class="logo-text">
+        <div class="logo-name" data-copy="site_name">Double Portion</div>
+        <div class="logo-tagline" data-copy="site_tagline">Commerce</div>
+      </div>
     </div>
     <nav class="nav">
       <a onclick="navigate('home')" data-nav="home">Home</a>
@@ -74,9 +72,39 @@
       <button class="cart-pill empty" onclick="navigate('quote')" id="cartPill">
         <span id="cartCount">0</span> in quote
       </button>
+      <!-- Mobile hamburger — visible only ≤768px -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </nav>
   </div>
 </header>
+
+<!-- ===================================================================
+     ===== MOBILE MENU (drawer) — shown only on small screens =====
+     =================================================================== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-head">
+    <div class="logo" onclick="navigateMobile('home')">
+      <img class="logo-icon" src="assets/images/logo/icon.png" alt="" onerror="this.style.display='none'">
+      <div class="logo-text">
+        <div class="logo-name" data-copy="site_name">Double Portion</div>
+        <div class="logo-tagline" data-copy="site_tagline">Commerce</div>
+      </div>
+    </div>
+    <button class="mobile-menu-close" aria-label="Close menu" onclick="toggleMobileMenu()">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu-links">
+    <a onclick="navigateMobile('home')" data-nav="home">Home</a>
+    <a onclick="navigateMobile('solutions')" data-nav="solutions">Solutions</a>
+    <a onclick="navigateMobile('catalog')" data-nav="catalog">Catalog</a>
+    <a onclick="navigateMobile('about')" data-nav="about">About</a>
+    <a onclick="navigateMobile('contact')" data-nav="contact">Contact</a>
+  </nav>
+  <button class="mobile-menu-cta btn btn-arrow" onclick="navigateMobile('quote')">Request a quote →</button>
+</div>
 
 
 <!-- ===================================================================
@@ -100,12 +128,21 @@
           <a class="btn btn-outline btn-arrow" onclick="navigate('quote')">Start your project</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-visual-content">
-          <div class="number" data-copy="homepage.hero_visual_number">20%</div>
-          <div class="label" data-copy="homepage.hero_visual_label">of profits to ministries &amp; charity</div>
+      <!-- WP-LOOP: 2 Hero Video Card entries rendered into #heroVideoCards -->
+      <div class="watch-first">
+        <span class="watch-first-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Recommended first step
+        </span>
+        <h2 class="watch-first-title">Watch these first</h2>
+        <p class="watch-first-sub">These 2 short videos will save you time and explain exactly how we work.</p>
+        <div class="watch-first-cards" id="heroVideoCards"></div>
+        <div class="watch-first-note">
+          <span class="watch-first-note-icon">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="watch-first-note-text">Watch <strong>in&nbsp;order</strong> before starting your project</span>
         </div>
-        <div class="hero-visual-quote" data-copy="homepage.hero_visual_quote">Customized merchandise should do more than place a logo on a product.</div>
       </div>
     </div>
   </section>
@@ -144,6 +181,32 @@
       </div>
     </div>
   </div>
+
+  <!-- ----- TRUSTED PARTNERS (logo slider) ----- -->
+  <!-- WP-LOOP: WP_Query over Partner CPT -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="eyebrow" data-copy="homepage.partners_eyebrow">Trusted by organizations that value stewardship, branding, and impact</div>
+      <!-- Populated by main.js from partners.json -->
+      <div class="partners-grid" id="partnersGrid" data-wp-loop="partners"></div>
+      <!-- Mobile-only pagination dots, populated by main.js -->
+      <div class="partners-dots" id="partnersDots"></div>
+    </div>
+  </section>
+
+  <!-- ----- TESTIMONIALS ----- -->
+  <!-- WP-LOOP: WP_Query over Testimonial CPT -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="homepage.testimonials_eyebrow">Client stories</div>
+        <h2 data-copy="homepage.testimonials_title">The partnership in their words</h2>
+      </div>
+      <!-- Populated by main.js from testimonials.json -->
+      <div class="testimonials-grid" id="testimonialsGrid" data-wp-loop="testimonials"></div>
+      <div class="testimonials-dots" id="testimonialsDots"></div>
+    </div>
+  </section>
 
   <!-- ----- SOLUTIONS PREVIEW (5 category cards) ----- -->
   <!-- WP-LOOP: WP_Query over Solution CPT, post_per_page=5 -->
@@ -188,26 +251,74 @@
     </div>
   </section>
 
-  <!-- ----- TRUSTED PARTNERS (logo slider) ----- -->
-  <!-- WP-LOOP: WP_Query over Partner CPT -->
-  <section class="partners-section">
-    <div class="container">
-      <div class="eyebrow" data-copy="homepage.partners_eyebrow">Trusted by organizations that value stewardship, branding, and impact</div>
-      <!-- Populated by main.js from partners.json -->
-      <div class="partners-grid" data-wp-loop="partners"></div>
-    </div>
-  </section>
-
-  <!-- ----- TESTIMONIALS ----- -->
-  <!-- WP-LOOP: WP_Query over Testimonial CPT -->
-  <section class="testimonials-section">
+  <!-- ----- EVERY GREAT PROJECT STARTS WITH A CONVERSATION ----- -->
+  <section class="conversation-section">
     <div class="container">
       <div class="section-header">
-        <div class="eyebrow" data-copy="homepage.testimonials_eyebrow">Client stories</div>
-        <h2 data-copy="homepage.testimonials_title">The partnership in their words</h2>
+        <div class="eyebrow">The conversation</div>
+        <h2>Every Great Project Starts With a Conversation</h2>
       </div>
-      <!-- Populated by main.js from testimonials.json -->
-      <div class="testimonials-grid" data-wp-loop="testimonials"></div>
+      <div class="conversation-contrast">
+        <div class="ask-card">
+          <span class="ask-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </span>
+          <span class="ask-label">Most promotional product companies ask,</span>
+          <p class="ask-question">&ldquo;What product do you want?&rdquo;</p>
+        </div>
+        <div class="conversation-vs">vs</div>
+        <div class="ask-card ask-card--accent">
+          <span class="ask-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </span>
+          <span class="ask-label">We ask,</span>
+          <p class="ask-question">&ldquo;What are you trying to accomplish?&rdquo;</p>
+        </div>
+      </div>
+
+      <div class="conversation-points">
+        <div class="conv-point">
+          <span class="conv-point-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </span>
+          <p>Because choosing the right merchandise isn&rsquo;t about finding more products&mdash;it&rsquo;s about finding the right solution.</p>
+        </div>
+        <div class="conv-point">
+          <span class="conv-point-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <p>Every organization has unique goals, audiences, budgets, and timelines. Instead of overwhelming you with thousands of products, we take the time to understand what success looks like for your organization before recommending merchandise solutions that maximize your branding impact.</p>
+        </div>
+        <div class="conv-point">
+          <span class="conv-point-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </span>
+          <p class="conv-emphasis">Our recommendations are guided by your objectives&mdash;not by what we&rsquo;re trying to sell.</p>
+        </div>
+        <div class="conv-point">
+          <span class="conv-point-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <p>Whether you&rsquo;re preparing for a conference, welcoming new students, recognizing volunteers, launching a fundraising campaign, or strengthening your corporate brand, our goal is to recommend the merchandise that best supports your mission&mdash;not simply fill an order.</p>
+        </div>
+        <div class="conv-point">
+          <span class="conv-point-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <p>That&rsquo;s why every project begins with a Discovery Call.</p>
+        </div>
+      </div>
+
+      <div class="conversation-highlight">
+        <span class="conv-highlight-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </span>
+        <p>Together, we&rsquo;ll help you find the right merchandise&mdash;not just more merchandise.</p>
+      </div>
+
+      <div class="conversation-cta">
+        <a class="btn btn-arrow" onclick="navigate('quote')">Begin the Conversation</a>
+      </div>
     </div>
   </section>
 
@@ -352,7 +463,7 @@
       <div class="quote-layout">
 
         <!-- ----- FORM ----- -->
-        <form class="quote-form" id="quoteForm" onsubmit="submitQuote(event)">
+        <form class="quote-form" id="quoteForm" novalidate onsubmit="submitQuote(event)">
 
           <!-- Section 1: Requester Information -->
           <div class="form-section">
@@ -361,9 +472,9 @@
               <h3>Requester information</h3>
             </div>
             <div class="field">
-              <label for="businessTitle">Business title</label>
+              <label for="businessTitle">Business title <span class="required">*</span></label>
               <div class="helper">President, Executive Director, Pastor, Principal, Marketing Manager, Event Coordinator, Purchasing Manager, Volunteer Coordinator</div>
-              <input type="text" id="businessTitle" placeholder="Your role">
+              <input type="text" id="businessTitle" placeholder="Your role" required>
             </div>
             <div class="field-row">
               <div class="field">
@@ -378,11 +489,20 @@
             <div class="field-row">
               <div class="field">
                 <label>Email address <span class="required">*</span></label>
-                <input type="email" id="email" required>
+                <input type="email" id="email" required
+                       autocomplete="email"
+                       placeholder="name@example.com"
+                       pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}"
+                       title="Enter a valid email address, e.g. name@example.com">
               </div>
               <div class="field">
                 <label>Phone number <span class="required">*</span></label>
-                <input type="tel" id="phone" required>
+                <input type="tel" id="phone" required
+                       autocomplete="tel"
+                       inputmode="tel"
+                       placeholder="+1 (555) 123-4567"
+                       pattern="[\d\s\(\)\+\.\-]{7,20}"
+                       title="Enter a valid phone number — digits, spaces, and + - ( ) . only (7–20 characters)">
               </div>
             </div>
           </div>
@@ -441,9 +561,10 @@
               <h3>Required in-hand date</h3>
             </div>
             <div class="field">
-              <label>When do you need your merchandise delivered? <span class="required">*</span></label>
+              <label for="inHandDate">When do you need your merchandise delivered? <span class="required">*</span></label>
               <div class="helper">This is the date you need your merchandise delivered to its final destination.</div>
-              <input type="date" id="inHandDate" required>
+              <!-- min is set to today at runtime in quote-cart.js so past dates can't be picked -->
+              <input type="date" id="inHandDate" name="inHandDate" required>
             </div>
             <div class="timeline-info">
               <strong data-copy="quote_page.timeline_info_title">Production &amp; shipping guidance</strong>
@@ -459,26 +580,79 @@
             </div>
             <div class="helper" style="margin-bottom: 1rem;">Shipping destination helps us estimate freight options, transit times, and project feasibility.</div>
             <div class="field">
-              <label>Street address <span class="required">*</span></label>
-              <input type="text" id="addrStreet" required>
+              <label for="addrStreet">Street address <span class="required">*</span></label>
+              <input type="text" id="addrStreet" name="addrStreet" required
+                     autocomplete="shipping address-line1"
+                     placeholder="123 Main St">
+            </div>
+            <div class="field">
+              <label for="addrStreet2">Apartment, suite, unit, building, floor <span class="optional">(optional)</span></label>
+              <input type="text" id="addrStreet2" name="addrStreet2"
+                     autocomplete="shipping address-line2"
+                     placeholder="Suite 400">
             </div>
             <div class="field-row-3">
               <div class="field">
-                <label>City <span class="required">*</span></label>
-                <input type="text" id="addrCity" required>
+                <label for="addrCity">City <span class="required">*</span></label>
+                <input type="text" id="addrCity" name="addrCity" required
+                       autocomplete="shipping address-level2">
               </div>
               <div class="field">
-                <label>State / Province <span class="required">*</span></label>
-                <input type="text" id="addrState" required>
+                <label for="addrState">State / Province <span class="required" id="stateRequiredMark">*</span><span class="optional" id="stateOptionalMark" hidden>(optional)</span></label>
+                <!-- US state dropdown (shown when Country = United States) -->
+                <select id="addrState" name="addrState" required
+                        autocomplete="shipping address-level1">
+                  <option value="" disabled selected>Select a state</option>
+                  <option>Alabama</option><option>Alaska</option><option>Arizona</option>
+                  <option>Arkansas</option><option>California</option><option>Colorado</option>
+                  <option>Connecticut</option><option>Delaware</option><option>District of Columbia</option>
+                  <option>Florida</option><option>Georgia</option><option>Hawaii</option>
+                  <option>Idaho</option><option>Illinois</option><option>Indiana</option>
+                  <option>Iowa</option><option>Kansas</option><option>Kentucky</option>
+                  <option>Louisiana</option><option>Maine</option><option>Maryland</option>
+                  <option>Massachusetts</option><option>Michigan</option><option>Minnesota</option>
+                  <option>Mississippi</option><option>Missouri</option><option>Montana</option>
+                  <option>Nebraska</option><option>Nevada</option><option>New Hampshire</option>
+                  <option>New Jersey</option><option>New Mexico</option><option>New York</option>
+                  <option>North Carolina</option><option>North Dakota</option><option>Ohio</option>
+                  <option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option>
+                  <option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option>
+                  <option>Tennessee</option><option>Texas</option><option>Utah</option>
+                  <option>Vermont</option><option>Virginia</option><option>Washington</option>
+                  <option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option>
+                  <option>Puerto Rico</option>
+                </select>
+                <!-- Free-text province/region (shown when Country is not United States); disabled by default -->
+                <input type="text" id="addrProvince" name="addrProvince"
+                       autocomplete="shipping address-level1"
+                       placeholder="Province / Region" disabled hidden>
               </div>
               <div class="field">
-                <label>Zip / Postal code <span class="required">*</span></label>
-                <input type="text" id="addrZip" required>
+                <label for="addrZip">Zip / Postal code <span class="required">*</span></label>
+                <input type="text" id="addrZip" name="addrZip" required
+                       autocomplete="shipping postal-code"
+                       inputmode="text"
+                       placeholder="90210">
               </div>
             </div>
             <div class="field">
-              <label>Country <span class="required">*</span></label>
-              <input type="text" id="addrCountry" required value="United States">
+              <label for="addrCountry">Country <span class="required">*</span></label>
+              <!-- WP-DATA: For production, swap this curated list for the full ISO 3166 country list. -->
+              <select id="addrCountry" name="addrCountry" required autocomplete="shipping country-name">
+                <option value="United States" selected>United States</option>
+                <option value="Canada">Canada</option>
+                <option value="Mexico">Mexico</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Australia">Australia</option>
+                <option value="Germany">Germany</option>
+                <option value="France">France</option>
+                <option value="Brazil">Brazil</option>
+                <option value="Philippines">Philippines</option>
+                <option value="Kenya">Kenya</option>
+                <option value="South Africa">South Africa</option>
+                <option value="India">India</option>
+                <option value="Other">Other (specify in notes)</option>
+              </select>
             </div>
           </div>
 
@@ -528,13 +702,16 @@
           <div class="submit-section">
             <button type="submit" class="submit-btn btn-arrow" data-copy="quote_page.submit_button">Begin the conversation</button>
             <div class="submit-features">
-              <span>Response within 1 business day</span>
+              <span>Response within 2 business days</span>
               <span>Budget-optimized recommendations</span>
               <span>Structured production planning</span>
             </div>
             <div class="privacy-notice" data-copy="quote_page.privacy_notice">
               By submitting this form, you consent to Double Portion Commerce contacting you regarding your project inquiry.
             </div>
+            <p class="privacy-notice-links">
+              See our <a onclick="navigate('legal', 'privacy')">Privacy Policy</a> and <a onclick="navigate('legal', 'cookies')">Cookie Policy</a>.
+            </p>
           </div>
         </form>
 
@@ -552,7 +729,7 @@
           <div class="process-step">
             <div class="step-num">2</div>
             <div class="step-content">
-              <div class="step-title">We contact you within 1 business day</div>
+              <div class="step-title">We contact you within 2 business days</div>
               <div class="step-desc">A team member reaches out to learn more about your project.</div>
             </div>
           </div>
@@ -602,21 +779,7 @@
     <div class="container">
       <div class="eyebrow" data-copy="about_page.eyebrow">Our story</div>
       <h1 data-copy="about_page.title">Customized merchandise should create meaningful impact</h1>
-      <p class="lead" data-copy="about_page.lead">Double Portion Commerce was founded on a simple belief.</p>
-    </div>
-  </section>
-  <section class="about-content">
-    <div class="container-narrow">
-      <p class="intro" data-copy="about_page.intro_quote">Many organizations were forced to choose between high pricing and limited strategic guidance.</p>
-
-      <!-- WP-LOOP: Loop about_page.body_paragraphs (array of strings) -->
-      <p>As we observed the merchandising industry, we noticed that many organizations were forced to choose between high pricing, overwhelming product catalogs, limited strategic guidance, or transactional vendors focused only on completing orders. Too often, ministries, schools, nonprofits, conferences, and growing businesses invested significant budgets into merchandise without receiving thoughtful recommendations or long-term partnership support.</p>
-      <p>That vision became the foundation of Double Portion Commerce.</p>
-      <p>Rather than operating as a traditional promotional products supplier, Double Portion Commerce was created to become a strategic merchandising partner — helping organizations navigate customized merchandise with greater clarity, stewardship, and purpose.</p>
-      <p>Through factory-direct sourcing, curated merchandise solutions, strategic branding guidance, and relationship-driven consultation, we help organizations create experiences that feel intentional, organized, and impactful.</p>
-      <p>We intentionally designed our business around consultation rather than simple transactions because we believe the best merchandise solutions come from understanding the mission behind the project — not simply supplying products from a catalog.</p>
-      <p>Whether it is a ministry conference, school orientation, nonprofit campaign, corporate event, or community outreach initiative, our goal is to help organizations create stronger connections, greater engagement, and lasting impressions through strategic customized merchandising solutions.</p>
-      <p>At the center of our business is a commitment to stewardship, long-term relationships, and purpose-driven commerce. We strive to build a company that not only serves clients well, but also creates meaningful impact beyond ourselves.</p>
+      <p class="lead" data-copy="about_page.lead">At Double Portion Commerce, we believe customized merchandise should do more than place a logo on a product—it should create meaningful connections, strengthen brands, and support the mission behind every organization.</p>
     </div>
   </section>
   <section class="mission-vision">
@@ -631,6 +794,56 @@
           <p data-copy="about_page.vision">To become a trusted global merchandising partner.</p>
         </div>
       </div>
+    </div>
+  </section>
+  <section class="about-content">
+    <div class="container-narrow">
+      <p class="intro" data-copy="about_page.intro_quote">We believed there should be a better approach.</p>
+
+      <!-- WP-LOOP: Loop about_page.body_paragraphs (array of strings) -->
+      <p>As we observed the merchandising industry, we noticed that many organizations were often forced to choose between high pricing, overwhelming product catalogs, or transactional vendors focused solely on processing orders. Ministries, schools, nonprofits, conferences, and businesses were investing significant budgets into merchandise without receiving the strategic guidance needed to maximize their branding impact.</p>
+      <p>That belief became the foundation of Double Portion Commerce.</p>
+      <p>Rather than operating as another promotional products supplier, we built our company around strategic partnership.</p>
+      <p>Every project begins by understanding your organization's mission, audience, goals, timeline, and budget before recommending merchandise solutions. Instead of overwhelming clients with thousands of products, we provide thoughtfully curated recommendations designed to maximize branding impact while delivering exceptional value through our factory-direct sourcing network.</p>
+      <p>We believe the best merchandise solutions are never simply about choosing products—they are about helping organizations tell their story, engage their audience, and create lasting connections.</p>
+      <p>Whether supporting a ministry conference, welcoming new students, strengthening a corporate brand, organizing a nonprofit fundraiser, or planning a community event, our goal remains the same: to help organizations create meaningful impact through strategic customized merchandising solutions.</p>
+      <p>Our commitment extends beyond completing orders. We strive to become a trusted merchandising partner—providing strategic guidance, dependable service, and long-term relationships that help organizations accomplish their mission with confidence.</p>
+    </div>
+  </section>
+  <section class="about-content about-purpose">
+    <div class="container-narrow">
+      <div class="section-header">
+        <div class="eyebrow" data-copy="about_page.purpose_eyebrow">Purpose</div>
+        <h2 data-copy="about_page.purpose_title">Purpose Beyond Business</h2>
+      </div>
+      <p>At Double Portion Commerce, we believe business is about more than delivering customized merchandise. It is about building trusted relationships, serving organizations with excellence, and creating value that extends far beyond each project.</p>
+      <p>We believe meaningful business should strengthen communities, support worthwhile missions, and create lasting impact. As our company grows, we are committed to donating a portion of our profits to ministries and charitable organizations, allowing every client project to contribute to something greater.</p>
+      <p>Our purpose is simple: to serve our clients with integrity, steward every project with care, and use the success we are entrusted with to support organizations that are making a positive difference in the lives of others.</p>
+      <p class="intro" data-copy="about_page.purpose_quote">Because we believe meaningful business should create meaningful impact.</p>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===================================================================
+     ===== PAGE: LEGAL (Privacy / Terms / Cookies / Accessibility) =====
+     WordPress: page-templates/legal.php — one template rendering the
+     document whose slug matches the request. Content lives in
+     data/legal-docs.json (WP: ACF / the WYSIWYG editor per legal page).
+     =================================================================== -->
+<div class="page" id="page-legal">
+  <section class="legal-hero">
+    <div class="container-narrow">
+      <div class="eyebrow">Legal</div>
+      <h1 id="legalTitle">Legal</h1>
+      <p class="legal-dates" id="legalDates"></p>
+    </div>
+  </section>
+  <section class="legal-body">
+    <div class="container-narrow">
+      <nav class="legal-switch" id="legalSwitch" aria-label="Legal documents"></nav>
+      <article class="legal-doc" id="legalContent"></article>
+      <p class="legal-updated-note" id="legalFootNote"></p>
     </div>
   </section>
 </div>
@@ -660,28 +873,33 @@
           </div>
           <div class="contact-detail">
             <div class="label" data-copy="contact_page.response_time_label">Response time</div>
-            <div class="value" data-copy="contact_page.response_time_value">Within 1 business day</div>
+            <div class="value" data-copy="contact_page.response_time_value">Within 2 business days</div>
           </div>
         </div>
 
         <!-- Contact form — WordPress: replace with [contact-form-7] or [gravityform] -->
         <div>
-          <div class="quote-side-panel" style="position: static;">
+          <form class="quote-side-panel" id="contactForm" novalidate onsubmit="submitContact(event)" style="position: static;">
             <h4 data-copy="contact_page.form_title">Send us a message</h4>
             <div class="field">
-              <label>Name</label>
-              <input type="text" placeholder="Your name">
+              <label for="contactName">Name <span class="required">*</span></label>
+              <input type="text" id="contactName" name="contactName" required
+                     autocomplete="name" placeholder="Your name">
             </div>
             <div class="field">
-              <label>Email</label>
-              <input type="email" placeholder="you@email.com">
+              <label for="contactEmail">Email <span class="required">*</span></label>
+              <input type="email" id="contactEmail" name="contactEmail" required
+                     autocomplete="email" placeholder="you@email.com"
+                     pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}"
+                     title="Enter a valid email address, e.g. name@example.com">
             </div>
             <div class="field">
-              <label>Message</label>
-              <textarea placeholder="How can we help?"></textarea>
+              <label for="contactMessage">Message <span class="required">*</span></label>
+              <textarea id="contactMessage" name="contactMessage" required
+                        placeholder="How can we help?"></textarea>
             </div>
-            <button type="button" class="submit-btn" style="width: 100%; justify-content: center;">Send message</button>
-          </div>
+            <button type="submit" class="submit-btn" style="width: 100%; justify-content: center;">Send message</button>
+          </form>
         </div>
       </div>
     </div>
@@ -714,12 +932,13 @@
         <h5>Company</h5>
         <a onclick="navigate('about')">About</a>
         <a onclick="navigate('contact')">Contact</a>
-        <a>How we work</a>
       </div>
       <div class="footer-col">
         <h5>Legal</h5>
-        <a>Privacy policy</a>
-        <a>Terms of service</a>
+        <a onclick="navigate('legal', 'privacy')">Privacy policy</a>
+        <a onclick="navigate('legal', 'terms')">Terms of use</a>
+        <a onclick="navigate('legal', 'cookies')">Cookie policy</a>
+        <a onclick="navigate('legal', 'accessibility')">Accessibility</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -755,8 +974,35 @@
 </div>
 
 
+<!-- ===================================================================
+     ===== MODAL: Video Lightbox (hero video cards) =====
+     WordPress: Keep as-is in footer.php (modal lives outside content area)
+     =================================================================== -->
+<div class="modal-overlay video-modal-overlay" id="videoModal">
+  <div class="video-modal">
+    <button class="modal-close video-modal-close" onclick="closeVideoModal()" aria-label="Close video">×</button>
+    <video id="videoModalPlayer" controls playsinline></video>
+  </div>
+</div>
+
+
 <!-- Toast notification -->
 <div class="toast" id="toast"></div>
+
+<!-- Back (previous page) button — appears when there is navigation history -->
+<button type="button" id="backNav" class="floating-btn back-nav" aria-label="Go back to previous page">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 12H5M12 19l-7-7 7-7"/>
+  </svg>
+  <span class="floating-btn-label">Back</span>
+</button>
+
+<!-- Back-to-top button — appears after scrolling down, smooth-scrolls to top -->
+<button type="button" id="backToTop" class="floating-btn back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
 
 
 <!-- ===================================================================

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "conversation",
+    "badge_num": "01",
+    "badge_label": "The conversation",
+    "duration": "2:28",
+    "caption": "Clarify your goals.",
+    "title": "Tell us your vision",
+    "description": "Every project starts with a conversation about your goals, timeline, and budget.",
+    "footer_icon": "?",
+    "footer_text": "What we cover: goals, audience, budget, timeline.",
+    "color_from": "#2D5F3F",
+    "color_to": "#1A3A26",
+    "cover_image": "images/hero-video-covers/conversation.png",
+    "video": "assets/videos/hero/conversation.mp4"
+  },
+  {
+    "id": "approach",
+    "badge_num": "02",
+    "badge_label": "Our approach",
+    "duration": "2:35",
+    "caption": "Understand our process.",
+    "title": "See how we work",
+    "description": "Factory-direct sourcing and strategic guidance, tailored to your mission.",
+    "footer_icon": "✓",
+    "footer_text": "What you get: sourcing strategy, curated recommendations, transparent pricing.",
+    "color_from": "#2D5F3F",
+    "color_to": "#1A3A26",
+    "cover_image": "images/hero-video-covers/approach.png",
+    "video": "assets/videos/hero/approach.mp4"
+  }
+]

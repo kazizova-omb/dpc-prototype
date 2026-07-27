@@ -4,41 +4,53 @@
     "title": "Conference essentials",
     "description": "Branded tote, journal, water bottle, lanyard — designed for attendee experience",
     "color_from": "#8B4A2B",
-    "color_to": "#5A2E1A"
+    "color_to": "#5A2E1A",
+    "image": "images/featured-collections/conference.jpg",
+    "icon_image": "assets/images/icons/featured-collections/conference.svg"
   },
   {
     "id": "welcome",
     "title": "Student welcome kits",
     "description": "Orientation essentials that build connection from day one",
     "color_from": "#3A4A6E",
-    "color_to": "#1F2A45"
+    "color_to": "#1F2A45",
+    "image": "images/featured-collections/welcome.jpg",
+    "icon_image": "assets/images/icons/featured-collections/welcome.svg"
   },
   {
     "id": "church",
     "title": "Church event merchandise",
     "description": "Curated for ministry conferences, retreats, and outreach events",
     "color_from": "#2D5F3F",
-    "color_to": "#1A3A26"
+    "color_to": "#1A3A26",
+    "image": "images/featured-collections/church.jpg",
+    "icon_image": "assets/images/icons/featured-collections/church.svg"
   },
   {
     "id": "corporate",
     "title": "Corporate branding",
     "description": "Premium merchandise for client appreciation and employee recognition",
     "color_from": "#4A4A4A",
-    "color_to": "#2A2A2A"
+    "color_to": "#2A2A2A",
+    "image": "images/featured-collections/corporate.jpg",
+    "icon_image": "assets/images/icons/featured-collections/corporate.svg"
   },
   {
     "id": "volunteer",
     "title": "Volunteer appreciation",
     "description": "Recognition merchandise for the people who make events possible",
     "color_from": "#6B3A52",
-    "color_to": "#3F2030"
+    "color_to": "#3F2030",
+    "image": "images/featured-collections/volunteer.jpg",
+    "icon_image": "assets/images/icons/featured-collections/volunteer.svg"
   },
   {
     "id": "bundle",
     "title": "Event merchandise bundles",
     "description": "Strategically grouped solutions for any event type or scale",
     "color_from": "#C9A961",
-    "color_to": "#8B7340"
+    "color_to": "#8B7340",
+    "image": "images/featured-collections/bundle.jpg",
+    "icon_image": "assets/images/icons/featured-collections/bundle.svg"
   }
 ]

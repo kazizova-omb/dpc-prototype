@@ -6,7 +6,8 @@
     "short_desc": "Conference merchandise, evangelism giveaways, youth ministry, mission trip kits, volunteer apparel — designed for ministry impact.",
     "approach": "Our work with churches and ministries centers on the mission behind the merchandise. We help conference organizers, ministry leaders, and outreach teams source merchandise that resonates with their audience, fits stewardship-conscious budgets, and scales for events of any size. Every recommendation balances branding impact, production timeline, and the long-term ministry vision.",
     "color_from": "#2D5F3F",
-    "color_to": "#1A3A26"
+    "color_to": "#1A3A26",
+    "image": "images/solutions/churches-ministries.jpg"
   },
   {
     "id": "schools-universities",
@@ -15,7 +16,8 @@
     "short_desc": "Orientation kits, alumni merchandise, student organization apparel, campus events — built around school spirit and lifelong connection.",
     "approach": "Schools and universities have distinct merchandising needs across the academic year — from orientation and admissions through alumni outreach. We help campus marketers, student life teams, and fundraising offices create merchandise programs that build community, celebrate milestones, and sustain school identity across generations.",
     "color_from": "#3A4A6E",
-    "color_to": "#1F2A45"
+    "color_to": "#1F2A45",
+    "image": "images/solutions/schools-universities.jpg"
   },
   {
     "id": "corporate-businesses",
@@ -24,7 +26,8 @@
     "short_desc": "Employee onboarding, trade shows, client appreciation, corporate gifting — premium merchandise that signals professionalism.",
     "approach": "For corporate clients, merchandise is a strategic touchpoint — from the first day of employee onboarding through high-stakes client appreciation moments. We curate professional-grade merchandise that reflects your brand standards, supports trade show presence, and creates the right impression at every interaction along the customer and employee journey.",
     "color_from": "#4A4A4A",
-    "color_to": "#2A2A2A"
+    "color_to": "#2A2A2A",
+    "image": "images/solutions/corporate-businesses.jpg"
   },
   {
     "id": "conferences-events",
@@ -33,7 +36,8 @@
     "short_desc": "Registration kits, speaker merchandise, VIP packages, event signage — orchestrated for memorable event experiences.",
     "approach": "Conferences and events require merchandise that works as part of a larger experience — coordinated, on-brand, and ready on time. We work with event planners, sponsors, and event-management teams to deliver registration kits, signage, speaker gifts, and VIP packages that elevate every touchpoint while staying within budget and timeline.",
     "color_from": "#8B4A2B",
-    "color_to": "#5A2E1A"
+    "color_to": "#5A2E1A",
+    "image": "images/solutions/conferences-events.jpg"
   },
   {
     "id": "nonprofits-community",
@@ -42,6 +46,7 @@
     "short_desc": "Fundraising, awareness campaigns, volunteer appreciation, community outreach — built around stewardship and impact.",
     "approach": "Nonprofits and community organizations operate with intentional budgets and meaningful missions. We help fundraising teams, volunteer coordinators, and outreach directors source merchandise that supports campaigns, recognizes contributors, and extends community impact — always with sensitivity to stewardship and the trust your supporters place in you.",
     "color_from": "#6B3A52",
-    "color_to": "#3F2030"
+    "color_to": "#3F2030",
+    "image": "images/solutions/nonprofits-community.jpg"
   }
 ]

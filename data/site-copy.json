@@ -1,5 +1,5 @@
 {
-  "site_name": "Double Portion Commerce",
+  "site_name": "Double Portion",
   "site_tagline": "Commerce",
   "site_description": "Factory-direct customized merchandising solutions designed to maximize branding impact while making wise use of your budget.",
   "contact_email": "sales@doubleportionusa.com",
@@ -79,17 +79,25 @@
   "about_page": {
     "eyebrow": "Our story",
     "title": "Customized merchandise should create meaningful impact",
-    "lead": "Double Portion Commerce was founded on a simple belief: merchandise should do more than place a logo on a product — it should help organizations create lasting impact.",
-    "intro_quote": "Many organizations were forced to choose between high pricing, overwhelming catalogs, limited strategic guidance, or transactional vendors. We believed there should be a better approach.",
+    "lead": "At Double Portion Commerce, we believe customized merchandise should do more than place a logo on a product—it should create meaningful connections, strengthen brands, and support the mission behind every organization.",
+    "intro_quote": "We believed there should be a better approach.",
     "body_paragraphs": [
-      "As we observed the merchandising industry, we noticed that many organizations were forced to choose between high pricing, overwhelming product catalogs, limited strategic guidance, or transactional vendors focused only on completing orders. Too often, ministries, schools, nonprofits, conferences, and growing businesses invested significant budgets into merchandise without receiving thoughtful recommendations or long-term partnership support.",
-      "That vision became the foundation of Double Portion Commerce.",
-      "Rather than operating as a traditional promotional products supplier, Double Portion Commerce was created to become a strategic merchandising partner — helping organizations navigate customized merchandise with greater clarity, stewardship, and purpose.",
-      "Through factory-direct sourcing, curated merchandise solutions, strategic branding guidance, and relationship-driven consultation, we help organizations create experiences that feel intentional, organized, and impactful.",
-      "We intentionally designed our business around consultation rather than simple transactions because we believe the best merchandise solutions come from understanding the mission behind the project — not simply supplying products from a catalog.",
-      "Whether it is a ministry conference, school orientation, nonprofit campaign, corporate event, or community outreach initiative, our goal is to help organizations create stronger connections, greater engagement, and lasting impressions through strategic customized merchandising solutions.",
-      "At the center of our business is a commitment to stewardship, long-term relationships, and purpose-driven commerce. We strive to build a company that not only serves clients well, but also creates meaningful impact beyond ourselves."
+      "As we observed the merchandising industry, we noticed that many organizations were often forced to choose between high pricing, overwhelming product catalogs, or transactional vendors focused solely on processing orders. Ministries, schools, nonprofits, conferences, and businesses were investing significant budgets into merchandise without receiving the strategic guidance needed to maximize their branding impact.",
+      "That belief became the foundation of Double Portion Commerce.",
+      "Rather than operating as another promotional products supplier, we built our company around strategic partnership.",
+      "Every project begins by understanding your organization's mission, audience, goals, timeline, and budget before recommending merchandise solutions. Instead of overwhelming clients with thousands of products, we provide thoughtfully curated recommendations designed to maximize branding impact while delivering exceptional value through our factory-direct sourcing network.",
+      "We believe the best merchandise solutions are never simply about choosing products—they are about helping organizations tell their story, engage their audience, and create lasting connections.",
+      "Whether supporting a ministry conference, welcoming new students, strengthening a corporate brand, organizing a nonprofit fundraiser, or planning a community event, our goal remains the same: to help organizations create meaningful impact through strategic customized merchandising solutions.",
+      "Our commitment extends beyond completing orders. We strive to become a trusted merchandising partner—providing strategic guidance, dependable service, and long-term relationships that help organizations accomplish their mission with confidence."
     ],
+    "purpose_eyebrow": "Purpose",
+    "purpose_title": "Purpose Beyond Business",
+    "purpose_paragraphs": [
+      "At Double Portion Commerce, we believe business is about more than delivering customized merchandise. It is about building trusted relationships, serving organizations with excellence, and creating value that extends far beyond each project.",
+      "We believe meaningful business should strengthen communities, support worthwhile missions, and create lasting impact. As our company grows, we are committed to donating a portion of our profits to ministries and charitable organizations, allowing every client project to contribute to something greater.",
+      "Our purpose is simple: to serve our clients with integrity, steward every project with care, and use the success we are entrusted with to support organizations that are making a positive difference in the lives of others."
+    ],
+    "purpose_quote": "Because we believe meaningful business should create meaningful impact.",
     "mission": "To help organizations create meaningful impact through strategic customized merchandising solutions.",
     "vision": "To become a trusted global merchandising partner for organizations seeking purposeful and impactful branding solutions."
   },
@@ -100,7 +108,7 @@
     "email_label": "Email",
     "best_for_quotes_label": "Best for quotes",
     "response_time_label": "Response time",
-    "response_time_value": "Within 1 business day",
+    "response_time_value": "Within 2 business days",
     "form_title": "Send us a message"
   },
   "quote_page": {
@@ -116,7 +124,7 @@
       },
       {
         "num": 2,
-        "title": "We contact you within 1 business day",
+        "title": "We contact you within 2 business days",
         "desc": "A team member reaches out to learn more about your project."
       },
       {
@@ -147,7 +155,7 @@
     "cart_info_body": "Providing an item budget helps us recommend the appropriate product quality, sourcing strategy, decoration method, and shipping solution for each product.",
     "submit_button": "Begin the conversation",
     "submit_features": [
-      "Response within 1 business day",
+      "Response within 2 business days",
       "Budget-optimized recommendations",
       "Structured production planning"
     ]
@@ -176,10 +184,6 @@
       {
         "label": "Contact",
         "target": "contact"
-      },
-      {
-        "label": "How we work",
-        "target": "#"
       }
     ],
     "legal_links": [

@@ -1,0 +1,2053 @@
+{
+ "privacy": {
+  "slug": "privacy",
+  "title": "Privacy Policy",
+  "eyebrow": "Legal",
+  "effective": "July 27, 2026",
+  "updated": "July 27, 2026",
+  "blocks": [
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "This Privacy Policy explains how ",
+      "b": false
+     },
+     {
+      "t": "Double Portion Commerce, LLC",
+      "b": true
+     },
+     {
+      "t": " (\"",
+      "b": false
+     },
+     {
+      "t": "Double Portion Commerce",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "DPC",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "we",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "us",
+      "b": true
+     },
+     {
+      "t": ",\" or \"",
+      "b": false
+     },
+     {
+      "t": "our",
+      "b": true
+     },
+     {
+      "t": "\") collects, uses, discloses, and protects information when you visit www.doubleportionusa.com (the \"",
+      "b": false
+     },
+     {
+      "t": "Site",
+      "b": true
+     },
+     {
+      "t": "\") or otherwise interact with us, including when you submit a quote request or contact us.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "By using the Site or submitting information to us, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with it, please do not use the Site or submit information through it.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "1. Who we are"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The party responsible for your personal information (the \"data controller\" for purposes of the EU/UK GDPR) is:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Double Portion Commerce, LLC",
+      "b": true
+     },
+     {
+      "t": ", a Tennessee limited liability company",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "5710 Willow Oak Dr, Ooltewah, TN 37363, United States",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Email: Sales@doubleportionusa.com · Phone: 423-243-0008",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Double Portion Commerce provides factory-direct, customized merchandising solutions to organizations. The Site is primarily a business-to-business (\"B2B\") portal for browsing solutions and submitting project ",
+      "b": false
+     },
+     {
+      "t": "quote requests",
+      "b": true
+     },
+     {
+      "t": ". We do not sell products or process payments directly through the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "2. Information we collect"
+   },
+   {
+    "k": "h3",
+    "t": "2.1 Information you provide to us"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Quote requests.",
+      "b": true
+     },
+     {
+      "t": " When you submit a quote request, we collect the information you enter, which may include:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Contact and business details:",
+      "b": true
+     },
+     {
+      "t": " your full name, business title/role, organization name, email address, and phone number.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Shipping / project location:",
+      "b": true
+     },
+     {
+      "t": " street address, city, state/province, ZIP/postal code, and country.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Project details:",
+      "b": true
+     },
+     {
+      "t": " products needed, estimated quantities, desired customization, budget allocated, required in-hand (delivery) date, and any notes or background you provide.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Quote cart contents:",
+      "b": true
+     },
+     {
+      "t": " the merchandise items you save to your quote request, including custom items you add manually.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Uploaded files:",
+      "b": true
+     },
+     {
+      "t": " logos, artwork, or design files you choose to upload (e.g., PNG, JPG, PDF, AI, EPS). These may contain your logos, trademarks, or other brand assets.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Contact messages.",
+      "b": true
+     },
+     {
+      "t": " When you use the contact form, we collect your name, email address, and the content of your message.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Other communications.",
+      "b": true
+     },
+     {
+      "t": " If you email, call, or otherwise contact us, we collect what you choose to share and keep a record of that correspondence.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "2.2 Information collected automatically"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "When you visit the Site, our hosting provider and standard web technologies may automatically collect limited technical information, such as your IP address, browser type and settings, device information, referring/exit pages, and the date and time of your visit, used to operate, secure, and troubleshoot the Site. Once analytics and advertising technologies are enabled (see Section 2.4), we and our providers may also collect usage and interaction data.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "2.3 Browser storage (Quote Cart)"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site uses your browser's ",
+      "b": false
+     },
+     {
+      "t": "local storage",
+      "b": true
+     },
+     {
+      "t": " to remember the items in your quote cart (key `dpc_quote_cart`) so it persists on reload. This stays in ",
+      "b": false
+     },
+     {
+      "t": "your browser",
+      "b": true
+     },
+     {
+      "t": " and is not transmitted to us unless and until you submit a quote request. You can clear it via your browser settings.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "2.4 Cookies, analytics, and advertising"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site uses local storage strictly necessary for the quote-cart feature. In addition, we use or plan to use ",
+      "b": false
+     },
+     {
+      "t": "analytics",
+      "b": true
+     },
+     {
+      "t": " (e.g., Google Analytics) and ",
+      "b": false
+     },
+     {
+      "t": "advertising",
+      "b": true
+     },
+     {
+      "t": " technologies (e.g., the Meta Pixel) to understand Site usage and measure and improve marketing. These set cookies or similar identifiers. Where required (e.g., for visitors in the EEA/UK), we request your consent through a cookie banner before setting non-essential cookies, and you can change your choices at any time. For details and controls, see our ",
+      "b": false
+     },
+     {
+      "t": "Cookie Policy",
+      "b": true
+     },
+     {
+      "t": ". California residents: see Section 9.3 regarding \"sale\"/\"sharing\" and your opt-out.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "2.5 Fonts and third-party resources"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site loads web fonts from ",
+      "b": false
+     },
+     {
+      "t": "Google Fonts",
+      "b": true
+     },
+     {
+      "t": " (`fonts.googleapis.com`, `fonts.gstatic.com`). When your browser requests them, your IP address and technical data are transmitted to Google, governed by the Google Privacy Policy (https://policies.google.com/privacy).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "2.6 Sensitive information"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We do not intentionally collect sensitive personal information (such as government IDs, financial account numbers, or health data). Please do not submit sensitive information through the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "3. How we use your information"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We use the information we collect to:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Respond to and process your quote requests",
+      "b": true
+     },
+     {
+      "t": ", prepare quotes, recommend products, sourcing, decoration methods, and shipping, and follow up with you;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Communicate with you",
+      "b": true
+     },
+     {
+      "t": " about your inquiry, projects, and merchandising solutions, including sending an auto-confirmation of your submission;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Manage our customer relationships and records",
+      "b": true
+     },
+     {
+      "t": " using our CRM and business tools (see Section 5);",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Fulfill projects",
+      "b": true
+     },
+     {
+      "t": " you engage us for, including coordinating sourcing, production, customization, and delivery;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Send marketing communications",
+      "b": true
+     },
+     {
+      "t": " where permitted, such as newsletters or updates — you can opt out at any time (see Section 8);",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Analyze and improve",
+      "b": true
+     },
+     {
+      "t": " the Site and our marketing, and operate, secure, and maintain the Site;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Comply with legal obligations",
+      "b": true
+     },
+     {
+      "t": ", enforce our terms, and prevent fraud or misuse.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "4. Legal bases for processing (EU/UK GDPR)"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "If you are in the EEA or UK, we rely on: ",
+      "b": false
+     },
+     {
+      "t": "performance of a contract / pre-contractual steps",
+      "b": true
+     },
+     {
+      "t": " (to respond to your quote request and provide services); ",
+      "b": false
+     },
+     {
+      "t": "consent",
+      "b": true
+     },
+     {
+      "t": " (e.g., for marketing and non-essential cookies — you may withdraw it at any time); ",
+      "b": false
+     },
+     {
+      "t": "legitimate interests",
+      "b": true
+     },
+     {
+      "t": " (to operate and secure the Site, communicate with business contacts, and grow our business); and ",
+      "b": false
+     },
+     {
+      "t": "legal obligation",
+      "b": true
+     },
+     {
+      "t": " (to comply with applicable law).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "5. How we share information"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We share personal information only as follows:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Service providers / processors",
+      "b": true
+     },
+     {
+      "t": ", acting on our instructions, including:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Supabase",
+      "b": true
+     },
+     {
+      "t": " — database and file storage where quote requests and uploaded artwork are stored (our primary record of your submission);",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Resend",
+      "b": true
+     },
+     {
+      "t": " — transactional email delivery (quote notifications and confirmations);",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "HubSpot",
+      "b": true
+     },
+     {
+      "t": " — customer relationship management (CRM) and email marketing;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Google (Workspace / Drive / Sheets)",
+      "b": true
+     },
+     {
+      "t": " — file and record storage;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Intuit QuickBooks",
+      "b": true
+     },
+     {
+      "t": " — accounting and invoicing;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Microsoft Power BI",
+      "b": true
+     },
+     {
+      "t": " — business analytics and reporting;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "our ",
+      "b": false
+     },
+     {
+      "t": "website hosting",
+      "b": true
+     },
+     {
+      "t": " provider(s);",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Google",
+      "b": true
+     },
+     {
+      "t": " and ",
+      "b": false
+     },
+     {
+      "t": "Meta",
+      "b": true
+     },
+     {
+      "t": " — website analytics and advertising (once enabled; see Sections 2.4 and 9.3).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Manufacturers and suppliers",
+      "b": true
+     },
+     {
+      "t": " — we share artwork, specifications, and project details with production partners as necessary to source, produce, customize, or ship your merchandise (factory-direct model).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Professional advisors",
+      "b": true
+     },
+     {
+      "t": " — accountants, lawyers, and similar advisors, where reasonably necessary.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Legal and safety",
+      "b": true
+     },
+     {
+      "t": " — to comply with law, respond to lawful requests, enforce our terms, or protect the rights, property, or safety of DPC, our customers, or others.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Business transfers",
+      "b": true
+     },
+     {
+      "t": " — in connection with a merger, acquisition, financing, or sale of assets, subject to confidentiality protections.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We require our service providers to protect your information and to use it only for the purposes for which we engage them. Except for the analytics/advertising activity described in Section 9.3 (which may be considered \"sharing\"/\"sale\" under California law), we do not sell or rent your personal information.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "6. International data transfers"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We are based in the United States, and we serve customers in the United States, the EEA/UK, and elsewhere. Information we collect is processed in the United States and other countries where our service providers operate. If you access the Site from outside the United States, your information will be transferred to and processed in the United States. Where required (e.g., for transfers from the EEA/UK), we implement appropriate safeguards such as Standard Contractual Clauses.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "7. Data retention"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We keep personal information only as long as necessary for the purposes described here:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Quote requests that do not become orders (leads):",
+      "b": true
+     },
+     {
+      "t": " up to ",
+      "b": false
+     },
+     {
+      "t": "24 months",
+      "b": true
+     },
+     {
+      "t": " from your last contact with us, then deleted or anonymized.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Customers who place an order:",
+      "b": true
+     },
+     {
+      "t": " order and transaction records for up to ",
+      "b": false
+     },
+     {
+      "t": "7 years",
+      "b": true
+     },
+     {
+      "t": ", to meet tax, accounting, and legal record-keeping requirements.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Uploaded artwork/logos:",
+      "b": true
+     },
+     {
+      "t": " kept for the duration of our relationship and your project; deleted or returned on request (this is your intellectual property, and we hold it minimally).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "8. Marketing communications"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "With your permission, we may add you to our email marketing list (managed via ",
+      "b": false
+     },
+     {
+      "t": "HubSpot",
+      "b": true
+     },
+     {
+      "t": ") to send newsletters and updates. Every marketing email includes an ",
+      "b": false
+     },
+     {
+      "t": "unsubscribe",
+      "b": true
+     },
+     {
+      "t": " link and our mailing address, and you can opt out at any time — either through that link or by contacting us at Sales@doubleportionusa.com. Opting out of marketing does not stop project-related communications about a quote or order you have with us. We do ",
+      "b": false
+     },
+     {
+      "t": "not",
+      "b": true
+     },
+     {
+      "t": " send marketing text messages (SMS).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "9. Your privacy rights"
+   },
+   {
+    "k": "h3",
+    "t": "9.1 Everyone"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Contact us at Sales@doubleportionusa.com to ask about the personal information we hold, to update or correct it, or to request deletion, subject to applicable law.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "9.2 EU/UK (GDPR) rights"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "If you are in the EEA or UK, you have the right to: access your personal data; request rectification or erasure; restrict or object to processing; data portability; and withdraw consent at any time (without affecting prior processing). You may also lodge a complaint with your local data protection authority.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h3",
+    "t": "9.3 California (CCPA/CPRA) rights"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "If you are a California resident, you have the right to ",
+      "b": false
+     },
+     {
+      "t": "know/access",
+      "b": true
+     },
+     {
+      "t": ", ",
+      "b": false
+     },
+     {
+      "t": "delete",
+      "b": true
+     },
+     {
+      "t": ", and ",
+      "b": false
+     },
+     {
+      "t": "correct",
+      "b": true
+     },
+     {
+      "t": " your personal information, to ",
+      "b": false
+     },
+     {
+      "t": "opt out of the \"sale\" or \"sharing\"",
+      "b": true
+     },
+     {
+      "t": " of your personal information, to ",
+      "b": false
+     },
+     {
+      "t": "limit the use of sensitive personal information",
+      "b": true
+     },
+     {
+      "t": ", and to ",
+      "b": false
+     },
+     {
+      "t": "not be discriminated against",
+      "b": true
+     },
+     {
+      "t": " for exercising your rights.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "\"Sale\"/\"Sharing.\"",
+      "b": true
+     },
+     {
+      "t": " We do not sell your personal information for money. However, our use of ",
+      "b": false
+     },
+     {
+      "t": "analytics and advertising technologies",
+      "b": true
+     },
+     {
+      "t": " (such as Google Analytics and the Meta Pixel) may involve disclosing identifiers and online activity to third parties in a way that is considered a ",
+      "b": false
+     },
+     {
+      "t": "\"sale\"",
+      "b": true
+     },
+     {
+      "t": " or ",
+      "b": false
+     },
+     {
+      "t": "\"sharing\" (cross-context behavioral advertising)",
+      "b": true
+     },
+     {
+      "t": " under the CCPA/CPRA. You can opt out by:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "using the ",
+      "b": false
+     },
+     {
+      "t": "\"Do Not Sell or Share My Personal Information\"",
+      "b": true
+     },
+     {
+      "t": " link / cookie-preferences control on the Site; and/or",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "enabling a ",
+      "b": false
+     },
+     {
+      "t": "Global Privacy Control (GPC)",
+      "b": true
+     },
+     {
+      "t": " signal in your browser, which we honor for the browser and device on which it is enabled.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "In the preceding 12 months, we have collected the categories of personal information described in ",
+      "b": false
+     },
+     {
+      "t": "Section 2",
+      "b": true
+     },
+     {
+      "t": " (identifiers; contact and business information; commercial information about your project; internet/network activity) for the business purposes in ",
+      "b": false
+     },
+     {
+      "t": "Section 3",
+      "b": true
+     },
+     {
+      "t": ". To exercise any right, contact us at Sales@doubleportionusa.com. You may use an authorized agent; we may verify your identity and the agent's authority before responding.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "10. Children's privacy"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site is intended for businesses and organizations and is ",
+      "b": false
+     },
+     {
+      "t": "not directed to children",
+      "b": true
+     },
+     {
+      "t": ". We do not knowingly collect personal information from children under 16 (or under 13 in the United States). If you believe a child has provided us personal information, contact us and we will delete it.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "11. Third-party links"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site may link to third-party websites or resources. We are not responsible for their privacy practices or content; please review their policies.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "12. Changes to this Privacy Policy"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We may update this Privacy Policy from time to time. When we do, we will revise the \"Last updated\" date and, where appropriate or required, provide additional notice. Your continued use of the Site after changes take effect constitutes acceptance of the updated Policy.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "13. Contact us"
+   },
+   {
+    "k": "h4",
+    "t": "Double Portion Commerce, LLC"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "5710 Willow Oak Dr, Ooltewah, TN 37363, United States",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Email: Sales@doubleportionusa.com · Phone: 423-243-0008",
+      "b": false
+     }
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "slug": "terms",
+  "title": "Terms of Use",
+  "eyebrow": "Legal",
+  "effective": "July 27, 2026",
+  "updated": "July 27, 2026",
+  "blocks": [
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "These Terms of Use (\"",
+      "b": false
+     },
+     {
+      "t": "Terms",
+      "b": true
+     },
+     {
+      "t": "\") govern your access to and use of www.doubleportionusa.com (the \"",
+      "b": false
+     },
+     {
+      "t": "Site",
+      "b": true
+     },
+     {
+      "t": "\") operated by ",
+      "b": false
+     },
+     {
+      "t": "Double Portion Commerce, LLC",
+      "b": true
+     },
+     {
+      "t": ", a Tennessee limited liability company (\"",
+      "b": false
+     },
+     {
+      "t": "Double Portion Commerce",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "DPC",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "we",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "us",
+      "b": true
+     },
+     {
+      "t": ",\" or \"",
+      "b": false
+     },
+     {
+      "t": "our",
+      "b": true
+     },
+     {
+      "t": "\"). Please read them carefully.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "By accessing or using the Site, submitting a quote request, or otherwise interacting with us through the Site, you agree to be bound by these Terms and by our [Privacy Policy](PRIVACY.md). If you do not agree, do not use the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "1. Who may use the Site"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site is intended for businesses and organizations. By using it, you represent that you are at least 18 years old and that, if you are acting on behalf of an organization, you have authority to bind it to these Terms.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "2. Nature of the Site — quotes are not orders"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Double Portion Commerce provides factory-direct, customized merchandising solutions. The Site lets you browse solutions and merchandise items and submit a ",
+      "b": false
+     },
+     {
+      "t": "quote request",
+      "b": true
+     },
+     {
+      "t": " describing your project. You acknowledge and agree that:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "The Site is informational.",
+      "b": true
+     },
+     {
+      "t": " Product descriptions, images, icons, colors, collections, and testimonials are for illustration only. Actual products, materials, availability, lead times, and pricing may differ. Many images are placeholders and do not represent exact products.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "No pricing or offer.",
+      "b": true
+     },
+     {
+      "t": " The Site does not display binding prices and does not constitute an offer to sell. Any budget figures you enter are estimates to help us scope your project.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Submitting a quote request is an inquiry, not a purchase or a binding order.",
+      "b": true
+     },
+     {
+      "t": " No payment is collected through the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "A binding agreement is formed only separately",
+      "b": true
+     },
+     {
+      "t": " — through a written quote, order confirmation, statement of work, or other agreement that we and you expressly accept outside the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Estimates only.",
+      "b": true
+     },
+     {
+      "t": " Any guidance on production times, shipping, freight, or in-hand dates is an estimate and is not guaranteed.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "3. Quote requests, cart, and communications"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "When you submit a quote request, you agree the information you provide is accurate and complete to the best of your knowledge. You consent to us contacting you regarding your inquiry and merchandising solutions, as described in our [Privacy Policy](PRIVACY.md). Your quote cart is stored in your browser's local storage for your convenience and may be cleared at any time.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "4. Your content and uploads"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site lets you upload files such as logos and artwork (\"",
+      "b": false
+     },
+     {
+      "t": "Your Content",
+      "b": true
+     },
+     {
+      "t": "\").",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Your representations.",
+      "b": true
+     },
+     {
+      "t": " You represent that you own Your Content or have all necessary rights, licenses, and permissions to provide it, and that Your Content — and our use of it as described here — does not infringe any third party's rights or any law.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "License to us.",
+      "b": true
+     },
+     {
+      "t": " You grant DPC a non-exclusive, worldwide, royalty-free license to use, reproduce, adapt, and process Your Content solely to evaluate your request, prepare quotes and mockups, and, if you engage us, produce and fulfill your project — including sharing it with our manufacturers and suppliers for that purpose. You may withdraw this license by asking us to stop using and to delete Your Content, except where we must retain it to complete a project or comply with law.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Responsibility.",
+      "b": true
+     },
+     {
+      "t": " You are solely responsible for Your Content. Do not upload anything unlawful, infringing, or harmful, or that you do not have the right to share.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "5. Acceptable use"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "You agree not to: use the Site for any unlawful, fraudulent, or unauthorized purpose; submit false, misleading, or another person's information without authorization; upload viruses or harmful code; attempt to gain unauthorized access to the Site or its systems; interfere with or disrupt the Site; scrape or harvest information by automated means without our permission; or copy or exploit the Site or its content except as expressly permitted.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "6. Intellectual property"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site and its content — text, copy, design, layout, graphics, logos, icons, and software — are owned by or licensed to DPC and protected by intellectual property laws. Subject to these Terms, we grant you a limited, revocable, non-exclusive, non-transferable license to access and use the Site to evaluate and request our services. All rights not expressly granted are reserved. ",
+      "b": false
+     },
+     {
+      "t": "\"Double Portion,\" \"Double Portion Commerce,\"",
+      "b": true
+     },
+     {
+      "t": " and the DPC logo are trademarks of DPC and may not be used without our prior written permission.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "7. Third-party links and resources"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "The Site may reference or link to third-party websites, partners, or resources (including web fonts served by Google and, once enabled, analytics and advertising providers). We do not control and are not responsible for third-party content, products, or practices. Your use of third-party services is at your own risk and subject to their terms.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "8. Disclaimers"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "THE SITE AND ALL CONTENT ARE PROVIDED \"",
+      "b": false
+     },
+     {
+      "t": "AS IS",
+      "b": true
+     },
+     {
+      "t": "\" AND \"",
+      "b": false
+     },
+     {
+      "t": "AS AVAILABLE",
+      "b": true
+     },
+     {
+      "t": ",\" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. We do not warrant that the Site will be uninterrupted, error-free, or secure, or that any information on it is accurate, complete, or current. Any reliance on Site content is at your own risk. This section does not affect any separate written agreement governing services you engage us to perform.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "9. Limitation of liability"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, DPC AND ITS OWNERS, OFFICERS, EMPLOYEES, AND AGENTS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL, ARISING OUT OF OR RELATING TO YOUR USE OF (OR INABILITY TO USE) THE SITE, ON ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY. OUR TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THE SITE WILL NOT EXCEED ONE HUNDRED U.S. DOLLARS (US$100). Some jurisdictions do not allow certain limitations, so some of the above may not apply to you.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "10. Indemnification"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "You agree to indemnify, defend, and hold harmless DPC and its owners, officers, employees, and agents from any claims, liabilities, damages, losses, and expenses (including reasonable attorneys' fees) arising out of or related to: (a) your use of the Site; (b) Your Content; (c) your violation of these Terms; or (d) your violation of any law or the rights of a third party.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "11. Changes to the Site and to these Terms"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We may modify, suspend, or discontinue the Site (or any part) at any time without notice. We may also update these Terms from time to time; when we do, we will revise the \"Last updated\" date. Changes are effective when posted. Your continued use after changes take effect constitutes acceptance.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "12. Governing law and disputes"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "These Terms are governed by the laws of the State of ",
+      "b": false
+     },
+     {
+      "t": "Tennessee",
+      "b": true
+     },
+     {
+      "t": ", United States, without regard to its conflict-of-laws rules. Any dispute arising out of or relating to these Terms or the Site will be subject to the exclusive jurisdiction and venue of the state and federal courts located in ",
+      "b": false
+     },
+     {
+      "t": "Hamilton County, Tennessee",
+      "b": true
+     },
+     {
+      "t": ", and you consent to personal jurisdiction there. Nothing in this section limits any separate dispute-resolution terms in a signed agreement for services.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "13. General"
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Entire agreement.",
+      "b": true
+     },
+     {
+      "t": " These Terms and the Privacy Policy are the entire agreement between you and DPC regarding the Site and supersede prior understandings on that subject. Separate signed agreements govern any services you engage us to perform.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Severability.",
+      "b": true
+     },
+     {
+      "t": " If any provision is unenforceable, the rest remain in full effect.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "No waiver.",
+      "b": true
+     },
+     {
+      "t": " Our failure to enforce any provision is not a waiver of it.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Assignment.",
+      "b": true
+     },
+     {
+      "t": " You may not assign these Terms without our consent; we may assign them in connection with a merger, acquisition, or sale of assets.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "Headings",
+      "b": true
+     },
+     {
+      "t": " are for convenience only.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "14. Contact us"
+   },
+   {
+    "k": "h4",
+    "t": "Double Portion Commerce, LLC"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "5710 Willow Oak Dr, Ooltewah, TN 37363, United States",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Email: Sales@doubleportionusa.com · Phone: 423-243-0008",
+      "b": false
+     }
+    ]
+   }
+  ]
+ },
+ "cookies": {
+  "slug": "cookies",
+  "title": "Cookie Policy",
+  "eyebrow": "Legal",
+  "effective": "July 27, 2026",
+  "updated": "July 27, 2026",
+  "blocks": [
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "This Cookie Policy explains how ",
+      "b": false
+     },
+     {
+      "t": "Double Portion Commerce, LLC",
+      "b": true
+     },
+     {
+      "t": " (\"",
+      "b": false
+     },
+     {
+      "t": "DPC",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "we",
+      "b": true
+     },
+     {
+      "t": ",\" \"",
+      "b": false
+     },
+     {
+      "t": "us",
+      "b": true
+     },
+     {
+      "t": "\") uses cookies and similar technologies on www.doubleportionusa.com (the \"",
+      "b": false
+     },
+     {
+      "t": "Site",
+      "b": true
+     },
+     {
+      "t": "\"). It should be read together with our [Privacy Policy](PRIVACY.md).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "1. What are cookies and similar technologies?"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Cookies are small text files stored on your device when you visit a website. \"Similar technologies\" include local storage, pixels/tags, and software development kits (SDKs) that store or read information on your device. They help sites function, remember preferences, and understand usage.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "2. Categories we use"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Strictly necessary / functional.",
+      "b": true
+     },
+     {
+      "t": " Required for the Site to work. We use your browser's ",
+      "b": false
+     },
+     {
+      "t": "local storage",
+      "b": true
+     },
+     {
+      "t": " to remember your quote-cart items (`dpc_quote_cart`). These are always active and do not require consent.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Analytics.",
+      "b": true
+     },
+     {
+      "t": " We use or plan to use ",
+      "b": false
+     },
+     {
+      "t": "Google Analytics",
+      "b": true
+     },
+     {
+      "t": " to understand how visitors use the Site so we can improve it (e.g., pages viewed, general location, device type). See Google's privacy information (https://policies.google.com/privacy).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Advertising / marketing.",
+      "b": true
+     },
+     {
+      "t": " We use or plan to use the ",
+      "b": false
+     },
+     {
+      "t": "Meta Pixel",
+      "b": true
+     },
+     {
+      "t": " to measure and improve our marketing and to reach relevant audiences on Meta platforms (Facebook, Instagram). See Meta's privacy policy (https://www.facebook.com/privacy/policy/).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Fonts.",
+      "b": true
+     },
+     {
+      "t": " The Site loads ",
+      "b": false
+     },
+     {
+      "t": "Google Fonts",
+      "b": true
+     },
+     {
+      "t": ", which causes your browser to contact Google servers (transmitting your IP address) to display the site's typography.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "*(Exact cookie names and durations will be listed here once analytics and advertising are enabled.)*",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "3. Your choices"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Consent banner.",
+      "b": true
+     },
+     {
+      "t": " Where required (e.g., for visitors in the EEA/UK), we ask for your consent before setting non-essential (analytics/advertising) cookies. You can accept or reject them and change your choice at any time via the cookie-preferences control on the Site.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "\"Do Not Sell or Share\" (California).",
+      "b": true
+     },
+     {
+      "t": " Our use of analytics/advertising technologies may be considered a \"sale\" or \"sharing\" under California law. You can opt out using the ",
+      "b": false
+     },
+     {
+      "t": "\"Do Not Sell or Share My Personal Information\"",
+      "b": true
+     },
+     {
+      "t": " link / cookie-preferences control on the Site, and we honor ",
+      "b": false
+     },
+     {
+      "t": "Global Privacy Control (GPC)",
+      "b": true
+     },
+     {
+      "t": " signals. See Section 9.3 of our [Privacy Policy](PRIVACY.md).",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Browser controls.",
+      "b": true
+     },
+     {
+      "t": " You can block or delete cookies through your browser settings and clear local storage there. Blocking strictly necessary items may affect how the Site works.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Opt-out tools.",
+      "b": true
+     },
+     {
+      "t": " You can opt out of Google Analytics via the Google Analytics Opt-out Browser Add-on (https://tools.google.com/dlpage/gaoptout), and manage ad preferences within your Meta account settings.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "4. Changes to this Cookie Policy"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We may update this Cookie Policy as our use of cookies changes or as required by law. We will revise the \"Last updated\" date above when we do.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "5. Contact us"
+   },
+   {
+    "k": "h4",
+    "t": "Double Portion Commerce, LLC"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "5710 Willow Oak Dr, Ooltewah, TN 37363, United States",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Email: Sales@doubleportionusa.com · Phone: 423-243-0008",
+      "b": false
+     }
+    ]
+   }
+  ]
+ },
+ "accessibility": {
+  "slug": "accessibility",
+  "title": "Accessibility Statement",
+  "eyebrow": "Legal",
+  "effective": "July 27, 2026",
+  "updated": "July 27, 2026",
+  "blocks": [
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Double Portion Commerce, LLC",
+      "b": true
+     },
+     {
+      "t": " is committed to making www.doubleportionusa.com accessible to as many people as possible, including people with disabilities.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "1. Our commitment"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We aim to conform to the ",
+      "b": false
+     },
+     {
+      "t": "Web Content Accessibility Guidelines (WCAG) 2.1, Level AA",
+      "b": true
+     },
+     {
+      "t": ", which are the internationally recognized standard for accessible web content. We treat accessibility as an ongoing effort and work to improve the Site over time.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "2. What we do"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We strive to:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "provide sufficient color contrast and readable typography;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "support keyboard navigation and clear focus states;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "use descriptive labels for forms, links, and interactive elements;",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "structure content with meaningful headings; and",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "r": [
+     {
+      "t": "keep the Site usable across common devices and screen sizes.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "3. Known limitations"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Some content or third-party components may not yet fully meet our accessibility goals. We are working to identify and address these areas. If you encounter a barrier, please let us know — your feedback helps us prioritize improvements.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "4. Feedback and assistance"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "If you have difficulty accessing any part of the Site, or need information in an alternative format, please contact us and we will do our best to help and to provide the information or service you need:",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h4",
+    "t": "Double Portion Commerce, LLC"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "Email: Sales@doubleportionusa.com · Phone: 423-243-0008",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "5710 Willow Oak Dr, Ooltewah, TN 37363, United States",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We aim to respond to accessibility feedback within a reasonable timeframe.",
+      "b": false
+     }
+    ]
+   },
+   {
+    "k": "h2",
+    "t": "5. Changes to this statement"
+   },
+   {
+    "k": "p",
+    "r": [
+     {
+      "t": "We may update this Accessibility Statement as the Site evolves and as our accessibility practices improve. We will revise the \"Last updated\" date above when we do.",
+      "b": false
+     }
+    ]
+   }
+  ]
+ }
+}

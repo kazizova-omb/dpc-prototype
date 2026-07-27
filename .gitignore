@@ -1,0 +1,10 @@
+# OS / editor junk
+.DS_Store
+**/.DS_Store
+
+# Claude Code session config (local only)
+.claude/
+
+# Large original image sources — processed/display images are committed;
+# these raw originals stay local to keep the repo lean.
+assets/images/**/_source/

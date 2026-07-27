@@ -1,0 +1,59 @@
+# Catalog product images — naming guide
+
+Drop each product photo into this folder using the EXACT filename below.
+Format: .jpg  |  Recommended: square (1:1), ~1000x1000px, product centered on a clean background.
+Images auto-appear in the Catalog grid. Until a file is added, that product shows a letter placeholder.
+
+ 1. Backpacks                ->  backpacks.jpg
+ 2. Banners                  ->  banners.jpg
+ 3. Blankets                 ->  blankets.jpg
+ 4. Button Down Shirts       ->  button-down-shirts.jpg
+ 5. Buttons                  ->  buttons.jpg
+ 6. Caps                     ->  caps.jpg
+ 7. Coloring Books           ->  coloring-books.jpg
+ 8. Desk Calendars           ->  desk-calendars.jpg
+ 9. Drawstring Bags          ->  drawstring-bags.jpg
+10. Embroidered Apparel      ->  embroidered-apparel.jpg
+11. Gel Highlighters         ->  gel-highlighters.jpg
+12. Hoodies                  ->  hoodies.jpg
+13. Jackets                  ->  jackets.jpg
+14. Journals                 ->  journals.jpg
+15. Key Chains               ->  key-chains.jpg
+16. Kids Sunglasses          ->  kids-sunglasses.jpg
+17. Lanyards                 ->  lanyards.jpg
+18. Magnets                  ->  magnets.jpg
+19. Mouse Pads               ->  mouse-pads.jpg
+20. Notebooks                ->  notebooks.jpg
+21. Office Supplies          ->  office-supplies.jpg
+22. Pens                     ->  pens.jpg
+23. Phone Holders            ->  phone-holders.jpg
+24. Pocket Notebooks         ->  pocket-notebooks.jpg
+25. Polos                    ->  polos.jpg
+26. Premium Apparel          ->  premium-apparel.jpg
+27. Premium Journals         ->  premium-journals.jpg
+28. Premium Notebooks        ->  premium-notebooks.jpg
+29. Premium Sunglasses       ->  premium-sunglasses.jpg
+30. Quarter Zip Sweaters     ->  quarter-zip-sweaters.jpg
+31. Rally Towels             ->  rally-towels.jpg
+32. Retractable Banners      ->  retractable-banners.jpg
+33. Scripture Cards          ->  scripture-cards.jpg
+34. Shirts                   ->  shirts.jpg
+35. Sleeve Patches           ->  sleeve-patches.jpg
+36. Sponsor Merchandise      ->  sponsor-merchandise.jpg
+37. Sport Jerseys            ->  sport-jerseys.jpg
+38. Stickers                 ->  stickers.jpg
+39. Sunglasses               ->  sunglasses.jpg
+40. Sweaters                 ->  sweaters.jpg
+41. T-Shirts                 ->  t-shirts.jpg
+42. Table Covers             ->  table-covers.jpg
+43. Tech Accessories         ->  tech-accessories.jpg
+44. Thank-You Merchandise    ->  thank-you-merchandise.jpg
+45. Tote Bags                ->  tote-bags.jpg
+46. Tumblers                 ->  tumblers.jpg
+47. Water Bottles            ->  water-bottles.jpg
+48. Window Decals            ->  window-decals.jpg
+49. Wireless Chargers        ->  wireless-chargers.jpg
+50. Wristbands               ->  wristbands.jpg
+51. Yard Signs               ->  yard-signs.jpg
+
+Total: 51 images needed (52 catalog items, but "Gel Highlighters" appears twice sharing one image).

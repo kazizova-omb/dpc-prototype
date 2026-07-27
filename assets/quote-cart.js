@@ -241,12 +241,125 @@ function closeCustomModal() {
  *
  * For now, this is a demo handler that shows summary in an alert.
  */
+/* Sets or clears an inline error under a single control: adds a red border
+ * (.is-invalid) and a persistent styled message (.field-error) below the field,
+ * matching the site design instead of the browser's transient native bubble.
+ * Also wires a one-time live-clear so the error disappears as soon as the user
+ * fixes that field. */
+function setFieldError(el, msg) {
+  const field = el.closest('.field');
+  if (!field) return;
+  el.classList.toggle('is-invalid', !!msg);
+  el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+  let err = field.querySelector('.field-error');
+  if (msg) {
+    if (!err) {
+      err = document.createElement('div');
+      err.className = 'field-error';
+      field.appendChild(err);
+    }
+    err.textContent = msg;
+    if (!el.dataset.errBound) {
+      el.dataset.errBound = '1';
+      // Clear any stale custom message first (email/phone use setCustomValidity);
+      // the native `pattern` still guards the format, so this is safe for all fields.
+      const clear = () => { el.setCustomValidity(''); if (el.checkValidity()) setFieldError(el, ''); };
+      el.addEventListener('input', clear);
+      el.addEventListener('change', clear);
+    }
+  } else if (err) {
+    err.remove();
+  }
+}
+
+/* Validates every control in a form, showing inline errors on the invalid ones,
+ * then smooth-scrolls the FIRST invalid field to the center of the viewport
+ * (landing below the sticky header via html { scroll-padding-top }) and focuses
+ * it. Returns true if any field was invalid (i.e. submission should be blocked). */
+function revealFormErrors(form) {
+  if (!form) return false;
+  let firstInvalid = null;
+  form.querySelectorAll('input, select, textarea').forEach(el => {
+    if (!el.willValidate) return; // skip disabled/hidden-excluded controls
+    const valid = el.checkValidity();
+    const msg = valid ? '' : (el.validity.valueMissing ? 'This field is required.' : el.validationMessage);
+    setFieldError(el, msg);
+    if (!valid && !firstInvalid) firstInvalid = el;
+  });
+  if (firstInvalid) {
+    firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    firstInvalid.focus({ preventScroll: true });
+    return true;
+  }
+  return false;
+}
+
+/* === CONTACT FORM (Contact page "Send us a message") ===
+ * WP-SUBMIT: In WordPress replace with Contact Form 7 / Gravity Forms, which
+ * emails sales@doubleportionusa.com server-side. */
+function submitContact(e) {
+  e.preventDefault();
+  const form = document.getElementById('contactForm');
+  const emailEl = document.getElementById('contactEmail');
+
+  // Friendlier email message (mirrors the native pattern rule).
+  emailEl.setCustomValidity('');
+  const email = emailEl.value.trim();
+  const emailValid = /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email);
+  if (email && !emailValid) emailEl.setCustomValidity('Please enter a valid email address, e.g. name@example.com');
+
+  if (revealFormErrors(form)) return;
+
+  const name = document.getElementById('contactName').value.trim();
+  alert(
+    `✓ Message sent (prototype demo)\n\n` +
+    `What would happen on the real site:\n` +
+    `• Your message is sent to sales@doubleportionusa.com\n` +
+    `• You receive an auto-confirmation email\n` +
+    `• A team member replies within 2 business days\n\n` +
+    `Sent by:\n` +
+    `• Name: ${name}\n` +
+    `• Email: ${email}`
+  );
+  form.reset();
+}
+
 function submitQuote(e) {
   e.preventDefault();
+
+  const form = document.getElementById('quoteForm');
+  const emailEl = document.getElementById('email');
+  const phoneEl = document.getElementById('phone');
+  const email = emailEl?.value.trim() || '';
+  const phone = phoneEl?.value.trim() || '';
+
+  // Attach friendlier messages for email/phone (mirrors the native pattern rules).
+  // Clear any previous custom error first so stale messages don't persist.
+  emailEl?.setCustomValidity('');
+  phoneEl?.setCustomValidity('');
+  const emailValid = /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email);
+  const digitCount = (phone.match(/\d/g) || []).length;
+  const phoneValid = /^[\d\s()+.\-]{7,20}$/.test(phone) && digitCount >= 7;
+  if (email && !emailValid) emailEl.setCustomValidity('Please enter a valid email address, e.g. name@example.com');
+  if (phone && !phoneValid) phoneEl.setCustomValidity('Please enter a valid phone number with at least 7 digits');
+
+  // Friendlier message when a past in-hand date is chosen (min = today).
+  const dateEl = document.getElementById('inHandDate');
+  if (dateEl) {
+    dateEl.setCustomValidity('');
+    if (dateEl.value && dateEl.validity.rangeUnderflow) {
+      dateEl.setCustomValidity('Please choose today or a future date.');
+    }
+  }
+
+  // Because the form has `novalidate`, we validate ourselves so we can show
+  // inline errors and scroll to the FIRST invalid field (see revealFormErrors).
+  if (revealFormErrors(form)) return;
+
   const data = {
     name: document.getElementById('fullName')?.value || '',
     org: document.getElementById('orgName')?.value || '',
-    email: document.getElementById('email')?.value || '',
+    email: email,
     items: cart.length,
     budget: document.getElementById('totalBudget')?.value || ''
   };
@@ -255,7 +368,7 @@ function submitQuote(e) {
     `What would happen on the real site:\n` +
     `• Your request is sent to sales@doubleportionusa.com\n` +
     `• You receive an auto-confirmation email\n` +
-    `• A team member contacts you within 1 business day\n\n` +
+    `• A team member contacts you within 2 business days\n\n` +
     `Summary captured:\n` +
     `• Name: ${data.name}\n` +
     `• Organization: ${data.org}\n` +
@@ -290,6 +403,35 @@ function escapeHtml(str) {
 }
 
 
+/* === Shipping: State (US dropdown) vs Province (free text) ===
+ * When Country is United States, show the 50-state dropdown; otherwise show a
+ * free-text province/region field. The inactive control is disabled + hidden so
+ * it is excluded from validation and submission. */
+function updateStateField() {
+  const country = document.getElementById('addrCountry');
+  const stateSelect = document.getElementById('addrState');
+  const provinceInput = document.getElementById('addrProvince');
+  if (!country || !stateSelect || !provinceInput) return;
+
+  const isUS = country.value === 'United States';
+  // US state dropdown — required (every US address has a state)
+  stateSelect.hidden = !isUS;
+  stateSelect.disabled = !isUS;
+  stateSelect.required = isUS;
+  // Free-text province/region — OPTIONAL for non-US, since many countries
+  // have no state/province concept; never force it.
+  provinceInput.hidden = isUS;
+  provinceInput.disabled = isUS;
+  provinceInput.required = false;
+
+  // Toggle the label marker: red "*" for the required US state, muted
+  // "(optional)" for the non-US province.
+  const reqMark = document.getElementById('stateRequiredMark');
+  const optMark = document.getElementById('stateOptionalMark');
+  if (reqMark) reqMark.hidden = !isUS;
+  if (optMark) optMark.hidden = isUS;
+}
+
 /* === Modal event listeners === */
 document.addEventListener('DOMContentLoaded', () => {
   const modal = document.getElementById('customModal');
@@ -301,4 +443,35 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeCustomModal();
   });
+
+  const country = document.getElementById('addrCountry');
+  if (country) {
+    country.addEventListener('change', updateStateField);
+    updateStateField(); // set correct initial state on load
+  }
+
+  // Required in-hand date can't be in the past: set the picker's min to today
+  // (the client's actual current date). This greys out past dates in the
+  // calendar and flags them in validation.
+  const dateEl = document.getElementById('inHandDate');
+  if (dateEl) {
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    dateEl.min = today;
+  }
+
+  // Back-to-top button: show after scrolling down ~400px, smooth-scroll up on click.
+  const backToTop = document.getElementById('backToTop');
+  if (backToTop) {
+    const toggle = () => backToTop.classList.toggle('visible', window.scrollY > 400);
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle(); // set correct initial state
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // Back (previous page) button — SPA history is managed in main.js (goBack).
+  const backNav = document.getElementById('backNav');
+  if (backNav) backNav.addEventListener('click', () => { if (window.goBack) window.goBack(); });
 });

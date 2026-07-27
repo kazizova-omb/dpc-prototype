@@ -1,17 +1,22 @@
 [
   {
-    "name": "Adventist Conference"
+    "name": "Allegheny West Conference",
+    "logo": "assets/images/partners/allegheny-west-conference.png"
   },
   {
-    "name": "Liberty University"
+    "name": "AudioVerse",
+    "logo": "assets/images/partners/audioverse.png"
   },
   {
-    "name": "Hope Ministries"
+    "name": "GYC",
+    "logo": "assets/images/partners/gyc.png"
   },
   {
-    "name": "Bridge Networks"
+    "name": "AWC Children's Ministries",
+    "logo": "assets/images/partners/awc-children.png"
   },
   {
-    "name": "Light Foundation"
+    "name": "Southern Adventist University",
+    "logo": "assets/images/partners/southern-adventist-university.png"
   }
 ]
