@@ -40,6 +40,83 @@
 
 
 /* === STORAGE LAYER === */
+/* === FORM EMAIL ENDPOINT ===
+ * Backend that emails quote/contact submissions via Resend (see
+ * email-worker/README.md). Leave empty ('') to keep the prototype's demo
+ * alert; set it to your Cloudflare Worker URL to send real emails. */
+const FORM_ENDPOINT = '';
+
+/* Largest artwork file we forward as an email attachment. Base64 inflates the
+ * payload ~33%, and Gmail rejects messages over 25 MB, so we stop well short.
+ * Bigger files are reported in the email instead, with a prompt to send them
+ * directly - the request itself is never lost because of an oversized file. */
+const MAX_ATTACHMENT_BYTES = 8 * 1024 * 1024;
+
+/* Read a File into base64 (without the "data:...;base64," prefix). */
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result).split(',')[1] || '');
+    reader.onerror = () => reject(new Error('Could not read ' + file.name));
+    reader.readAsDataURL(file);
+  });
+}
+
+/* Collect the artwork chosen in the quote form, ready for the email worker. */
+async function collectAttachments(inputId) {
+  const input = document.getElementById(inputId);
+  const files = input && input.files ? Array.from(input.files) : [];
+  const out = [];
+  for (const file of files) {
+    const entry = { filename: file.name, size: file.size };
+    if (file.size <= MAX_ATTACHMENT_BYTES) {
+      try { entry.content = await fileToBase64(file); } catch (_) { /* listed, not attached */ }
+    }
+    out.push(entry);
+  }
+  return out;
+}
+
+/* Shared submit handler. With FORM_ENDPOINT set, POST the payload to the Worker
+ * (which sends the internal + confirmation emails through Resend); otherwise
+ * fall back to the demo alert so the prototype still works. */
+async function sendFormEmail(form, payload, opts) {
+  opts = opts || {};
+
+  if (!FORM_ENDPOINT) {
+    alert(opts.demoMessage || '✓ Submitted (prototype demo)');
+    form.reset();
+    if (opts.onSuccess) opts.onSuccess();
+    return;
+  }
+
+  const btn = form.querySelector('button[type="submit"], button.btn-primary, button');
+  const prevLabel = btn ? btn.textContent : '';
+  if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+  try {
+    const res = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    let out = {};
+    try { out = await res.json(); } catch (_) { out = { ok: res.ok }; }
+    if (!res.ok || !out.ok) throw new Error(out.error || ('HTTP ' + res.status));
+
+    alert(opts.successMessage || '✓ Sent — we\'ll be in touch within 2 business days.');
+    form.reset();
+    if (opts.onSuccess) opts.onSuccess();
+  } catch (err) {
+    alert(
+      '⚠️ Sorry, we couldn\'t send that right now. Please try again, or email ' +
+      'sales@doubleportionusa.com directly.\n\n(' + (err.message || err) + ')'
+    );
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = prevLabel; }
+  }
+}
+
 /* WP-STORAGE: This block uses localStorage. Safe to keep as-is.
    If you want server-side cart sync, replace with WP REST API calls. */
 const STORAGE_KEY = 'dpc_quote_cart';
@@ -311,20 +388,21 @@ function submitContact(e) {
   if (revealFormErrors(form)) return;
 
   const name = document.getElementById('contactName').value.trim();
-  alert(
-    `✓ Message sent (prototype demo)\n\n` +
-    `What would happen on the real site:\n` +
-    `• Your message is sent to sales@doubleportionusa.com\n` +
-    `• You receive an auto-confirmation email\n` +
-    `• A team member replies within 2 business days\n\n` +
-    `Sent by:\n` +
-    `• Name: ${name}\n` +
-    `• Email: ${email}`
-  );
-  form.reset();
+  sendFormEmail(form, {
+    type: 'contact',
+    contactName: name,
+    contactEmail: email,
+    contactMessage: document.getElementById('contactMessage')?.value.trim() || ''
+  }, {
+    successMessage: '✓ Message sent — a team member will reply within 2 business days.',
+    demoMessage:
+      `✓ Message sent (prototype demo)\n\n` +
+      `On the live site this emails sales@doubleportionusa.com and sends you a confirmation.\n\n` +
+      `• Name: ${name}\n• Email: ${email}`
+  });
 }
 
-function submitQuote(e) {
+async function submitQuote(e) {
   e.preventDefault();
 
   const form = document.getElementById('quoteForm');
@@ -356,26 +434,39 @@ function submitQuote(e) {
   // inline errors and scroll to the FIRST invalid field (see revealFormErrors).
   if (revealFormErrors(form)) return;
 
-  const data = {
-    name: document.getElementById('fullName')?.value || '',
-    org: document.getElementById('orgName')?.value || '',
+  const val = (id) => document.getElementById(id)?.value.trim() || '';
+  const payload = {
+    type: 'quote',
+    fullName: val('fullName'),
+    businessTitle: val('businessTitle'),
+    orgName: val('orgName'),
     email: email,
-    items: cart.length,
-    budget: document.getElementById('totalBudget')?.value || ''
+    phone: phone,
+    addrStreet: val('addrStreet'), addrStreet2: val('addrStreet2'),
+    addrCity: val('addrCity'), addrState: val('addrState'), addrProvince: val('addrProvince'),
+    addrZip: val('addrZip'), addrCountry: val('addrCountry'),
+    productsNeeded: val('productsNeeded'), quantities: val('quantities'),
+    customization: val('customization'), totalBudget: val('totalBudget'),
+    inHandDate: val('inHandDate'), projectStory: val('projectStory'),
+    additionalNotes: val('additionalNotes'),
+    hasLogo: !!(document.getElementById('logoUpload')?.files?.length),
+    attachments: await collectAttachments('logoUpload'),
+    cart: cart.map((i) => ({ name: i.name, quantity: i.quantity, budget: i.budget, custom: !!i.custom }))
   };
-  alert(
-    `✓ Quote request submitted (prototype demo)\n\n` +
-    `What would happen on the real site:\n` +
-    `• Your request is sent to sales@doubleportionusa.com\n` +
-    `• You receive an auto-confirmation email\n` +
-    `• A team member contacts you within 2 business days\n\n` +
-    `Summary captured:\n` +
-    `• Name: ${data.name}\n` +
-    `• Organization: ${data.org}\n` +
-    `• Email: ${data.email}\n` +
-    `• Items in cart: ${data.items}\n` +
-    `• Total budget: $${data.budget}`
-  );
+  sendFormEmail(form, payload, {
+    successMessage: '✓ Quote request submitted — a team member will contact you within 2 business days.',
+    demoMessage:
+      `✓ Quote request submitted (prototype demo)\n\n` +
+      `On the live site this emails sales@doubleportionusa.com and sends you a confirmation.\n\n` +
+      `• Name: ${payload.fullName}\n• Organization: ${payload.orgName}\n• Email: ${payload.email}\n` +
+      `• Items in cart: ${cart.length}\n• Total budget: $${payload.totalBudget}`,
+    onSuccess: () => {
+      cart = [];
+      saveCart();
+      updateCartUI();
+      if (typeof renderCart === 'function') renderCart();
+    }
+  });
 }
 
 
