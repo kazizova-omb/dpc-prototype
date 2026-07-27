@@ -44,7 +44,7 @@
  * Backend that emails quote/contact submissions via Resend (see
  * email-worker/README.md). Leave empty ('') to keep the prototype's demo
  * alert; set it to your Cloudflare Worker URL to send real emails. */
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://dpc-email.sales-e64.workers.dev';
 
 /* Largest artwork file we forward as an email attachment. Base64 inflates the
  * payload ~33%, and Gmail rejects messages over 25 MB, so we stop well short.

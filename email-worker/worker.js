@@ -490,8 +490,14 @@ const textConfirm = (name, meta, what) =>
 
 /* ---------- transport ---------- */
 
+/* TO_EMAIL may list several inboxes, comma-separated - handy while testing, so
+ * the client and whoever is checking the work both get the notification. */
+const recipients = (v) => String(v || '').split(',').map((s) => s.trim()).filter(Boolean);
+
 async function sendEmail(env, { to, subject, html, text, reply_to, attachments }) {
-  const payload = { from: env.FROM_EMAIL, to: [to], subject, html, text, reply_to };
+  const list = recipients(to);
+  if (!list.length) throw new Error('No recipient');
+  const payload = { from: env.FROM_EMAIL, to: list, subject, html, text, reply_to };
   if (attachments && attachments.length) payload.attachments = attachments;
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
